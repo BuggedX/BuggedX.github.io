@@ -198,8 +198,8 @@ Verze 0.3.9 - příručka hráče.
 
 *Válečník*
 
-- **Strážný**: strážil jsi zákon, pořádek a nebo movitého patrona, máš pouta.
-- **Voják**: sloužil jsi u organizované armády a nebo kompanie, máš svůj bývalý tabard a nebo varkoč.
+- **Strážný**: strážil jsi zákon, pořádek a nebo movitého patrona, máš pouta a jejich klíč.
+- **Voják**: sloužil jsi u organizované armády a nebo kompanie, máš svůj bývalý tabard/varkoč.
 - **Barbar**: pocházíš z kmene žijícího mimo civilizaci, máš trofej z monstra a nebo zvířete.
 
 *Hraničář*
@@ -292,20 +292,20 @@ Drobné předměty získané ze zázemí jsou zdarma k nošení.
 6. **Válečná sekera**: 10 zl, na dosah, k8/k10, \[V, 2 sloty\].  
 7. **Halapartna**: 10 zl, 2\*na dosah, k10, \[2R, 2 sloty\].  
 8. **Kuš**: 10 zl, daleko, k6, \[2R, N\].
-9. **Palice**: 8 zl, na dosah, k10, \[2R\]. 
+9. **Palice**: 8 zl, na dosah, k10, \[2R, T\]. 
 10. **Rapír**: 8 zl, na dosah, k6, \[F\].  
 11. **Luk**: 8 zl, daleko, k6 \[2R\].  
 12. **Meč**: 6 zl, na dosah, k6.  
-13. **Palcát**: 4 zl, na dosah, k6.  
+13. **Palcát**: 6 zl, na dosah, k6, \[T\].  
 14. **Sekyrka**: 2 zl, na dosah/blízko, k6, \[Vrh\].  
 15. **Dýka**: 1 zl, na dosah/blízko, k4, \[F, Vrh\].  
 16. **Kopí**: 1 zl, na dosah/blízko, k6/k8, \[V, Vrh\].  
-17. **Kyj**: ½ zl, na dosah, k4.  
-18. **Hůl**: ½ zl, na dosah, k4, \[2R\].  
-19. **Prak**: ½ zl, daleko, k4, \[N\].  
-20. **Oštěp**: ½ zl, na dosah/daleko, k6, \[Vrh\].
+17. **Kyj**: ½ zl, na dosah, k4, \[T\].  
+18. **Hůl**: ½ zl, na dosah, k4, \[2R, T\].  
+19. **Prak**: ½ zl, daleko, k4, \[N, T\].  
+20. **Pěsti/kopy**: 0 zl, na dosah, k3, \[T, 0 slotů\].
 
-**2R:** obouruční, **V:** verzatilní *(jednoruční/obouruční)*, **F:** finesa *(můžeš dělat útoky přes obratnost)*, **Vrh:** vrhací *(na dálku přes sílu nebo obratnost)*, **N:** nabíjecí *(nabití zabere celý pohyb)*.
+**2R:** obouruční, **V:** verzatilní *(jednoruční/obouruční)*, **F:** finesa *(můžeš dělat útoky přes obratnost)*, **Vrh:** vrhací *(na dálku přes sílu nebo obratnost)*, **N:** nabíjecí *(nabití zabere celý pohyb)*, **T:** tupá *(při snížení protivníka na 0žv, může poslat protivníka do bezvědomí)*.
 **PN:** pomalé nabíjení *(nabití zabere celou akci)*, **Dev:** devastující *(při kritickém zásahu se počet kostek poškození trojnásobí)*, **Neb:** nebezpečná *(při kritickém neúspěchu zbraň vybuchne a zraní držitele svou kostkou poškození, zbraň je tímto rozbita)*.
 
 #### **Zdatnost dle povolání**:
@@ -314,7 +314,9 @@ Drobné předměty získané ze zázemí jsou zdarma k nošení.
 3. **Kněz**: pistole, kuš, palice, palcát, dýka, kyj, hůl a všechny zbroje a štíty.  
 4. **Kouzelník**: pistole, dýka, hůl.  
 5. **Bard**: pistole, rapír, kuš, meč, palcát, dýka, kyj, hůl, prak a lehké/střední zbroje.  
-6. **Zloděj**: pistole, rapír, kuš, meč, dýka, kyj, prak a lehké zbroje.  
+6. **Zloděj**: pistole, rapír, kuš, meč, dýka, kyj, prak a lehké zbroje.
+
+*(bez zdatnosti jsou hody na útok se zbraní s nevýhodou).*
 
 #### **Zbroje**: 
 *\[zbroj, cena, sloty, třída zbroje, vlastnosti\].*
@@ -337,9 +339,9 @@ Drobné předměty získané ze zázemí jsou zdarma k nošení.
 - **Lano** *(20m)*: 1 zl *(konopné)*
 - **Lucerna**: 5 zl *(2x dosvit, na petrolej)*
 - **Lůj** *(sklenička)*: ½ zl *(lubrikant)*
-- **Past na medvědy**: 5 zl *(chyceni k6)*
-- **Petrolej** *(baňka)*: 1 zl *(hořlavé)*
-- **Pochodeň**: ½ zl *(3ks na táborák)*
+- **Past na medvědy**: 5 zl *(chyceni, k4)*
+- **Petrolej** *(baňka)*: 1 zl *(hořlavé, k4)*
+- **Pochodeň**: ½ zl.
 - **Polní lopatka**: 2 zl *(vykopávky)*
 - **Síť**: ½ zl *(k polapení tvora)*
 - **Stan**: 10 zl *(2m2, pro dvě osoby)*
@@ -403,7 +405,7 @@ Drobné předměty získané ze zázemí jsou zdarma k nošení.
 - **Kouzelnická zbraň**: \[8 kol, na sebe\], tvá hůl způsobuje k6 magického poškození a útočíš s ní pomocí sesílacího bonusu.  
 - **Levitující disk**: \[8 kol, blízko\], vytvoř disk, který unese až 20 slotů vybavení po dobu 8 kol. Nedokáže překonávat propasti.  
 - **Magická střela**: \[okamžité, daleko\], vystřelíš zářící střelu magické energie, cíl dostane k6 magického poškození.  
-- **Mágova zbroj**: \[8 kol, na sebe\], průhledná vrstva energie chrání tvé tělo, tvá TZ je 15 (20 při kritickém úspěchu).  
+- **Mágova zbroj**: \[8 kol, na sebe\], průhledná vrstva energie chrání tvé tělo, tvá TZ je 14 (18 při kritickém úspěchu).  
 - **Nemrtvost**: \[soustředění, na dosah\], ostatky povstanou jako umrlec TZ: 10, ŽV: 3, útk \+0 k4, pak se rozpadnou na prach.  
 - **Očarování osoby**: \[8 dní, blízko\], jeden blízký humanoid úrovně 2 a nižší, k tobě bude přátelský po 8 dní nebo dokud mu ty a nebo tví spojenci neublíží. Po skončení si je cíl vědom toho, že byl očarován.  
 - **Pomalý pád**: \[okamžité *(reakce na pád)*, na sebe\], rychlost tvého pádu se okamžitě zpomalí, dokud bezpečně nepřistaneš.  
