@@ -23,6 +23,7 @@ Verze 0.3.9 - příručka hráče.
 
 [9. Průzkum temných stínů](#průzkum-temných-stínů)
 
+10. Nástroje vypravěče
 
 ## Přehled pravidel
 1. Každá postava ve svém kole může udělat akci a pohyb.
@@ -607,19 +608,19 @@ Učení fint trvá jeden oddech *(týden volného času)*. Fintu se můžou post
 
 #### Finty INTELIGENCE
 
-- **Alchymické bomby**: nosíš u sebe soupravu na výrobu bomb *(zdarma k nošení)*. Při selhání se o výrobu bomb můžeš pokusit až po odpočinku. Bomba se stane po dalším odpočinku inertní.   
-\- **Záblesková bomba**: OB 12 INT na výrobu, zabírá jeden slot. Lze hodit až na blízkou vzdálenost, všichni v temnotě vidící tvorové, kteří zahlédnou záblesk si musí hodit OB 12 ODL, jinak dočasně oslepnou.  
-\- **Výbušná bomba**: OB 15 INT na výrobu, zabírá jeden slot. Lze hodit až na blízkou vzdálenost, všichni v blízké oblasti kolem bomby musí hodit OB 15 OBR, jinak je zasáhne výbuch šrapnelu za 3k6.
-\- **Kouřová bomba**: OB 12 INT na výrobu, zabírá jeden slot. Lze hodit až na blízkou vzdálenost, v blízké oblasti kolem dopadu udělá oblak kouře na 4 kola, který se šíří kolem rohů, všichni uvnitř oblaku jsou oslepení a skrze oblak není vidět. Kouř může být otráven jedem zranění a nebo paralýzy.
+- **Alchymické bomby**: nosíš u sebe soupravu na výrobu bomb *(zdarma k nošení)*. Můžeš se pokusit připravit a okamžitě použít bombu. Při selhání se o přípravu bomb můžeš pokusit až po odpočinku *(každá bomba se vyčerpává zvlášť)*.
+  * **Záblesková bomba**: OB 9 INT na výrobu, zabírá jeden slot. Lze hodit až na blízkou vzdálenost, všichni v temnotě vidící tvorové, kteří zahlédnou záblesk si musí hodit OB 9 ODL, jinak dočasně oslepnou.  
+  * **Kouřová bomba**: OB 12 INT na výrobu, zabírá jeden slot. Lze hodit až na blízkou vzdálenost, v blízké oblasti kolem místa dopadu udělá oblak kouře na 4 kola, který se šíří kolem rohů, všichni uvnitř oblaku jsou oslepení a skrze oblak není vidět.  
+  * **Výbušná bomba**: OB 15 INT na výrobu, zabírá jeden slot. Lze hodit až na blízkou vzdálenost, všichni na dosah od místa dopadu musí hodit OB 15 OBR, jinak je zasáhne výbuch šrapnelu za 3k6.  
 
 - **Přetížení**: můžeš se pokusit znovu seslat již vyčerpané kouzlo které znáš, bez ohledu na výsledek tě seslání stojí (k6\*třída kouzla) životů, při neúspěšném seslání se počítá jako kritické selhání.
 
 - **Homunkulus**: pomocí magického rituálu si ze své krve a masa vytvoříš drobného loajálního přítelíčka. Přítelíček umí létat a mluvit obecnou řečí. Pokud ho vidíš, můžeš skrze něj seslat kouzla. Přítelíček má TZ: 13, ŽV: 4, kousnutí: \+3 k2. Když o přítelíčka přijdeš, můžeš si vytvořit v civilizaci dalšího za cenu 100 zl.
 
-- **Používání jedů**: umíš bezpečně aplikovat jedy a nosíš u sebe jedovou soupravu *(zdarma k nošení)*. Při selhání se o výrobu můžeš pokusit až po odpočinku. Jed vydrží do dalšího odpočinku, pak se stane inertním.    
-\- **Jed zranění**: výroba OB 12 INT, jeden šíp nebo jeden úspěšný útok zbraní. OB 12 ODL, při neúspěchu dostane cíl k6 zranění.  
-\- **Jed paralýzy**: výroba OB 15 INT, jeden šíp nebo jeden úspěšný útok zbraní. OB 15 ODL, při neúspěchu paralýza.  
-\- **Jed smrti**: výroba OB 18 INT, jed musí být pozřen, OB 18 ODL, při neúspěchu cíl padne na 0 žv do 4 kol.  
+- **Používání jedů**: nosíš u sebe jedovou soupravu *(zdarma k nošení)*. Můžeš se pokusit připravit a okamžitě použít jed. Při selhání se o výrobu můžeš pokusit až po odpočinku *(každý jed se vyčerpává zvlášť)*.
+  * **Jed zranění**: výroba OB 12 INT, jedna střela a nebo jeden úspěšný útok zbraní. OB 12 ODL, při neúspěchu dostane cíl k6 zranění *(k8 žv úr4+, k10 žv úr7+, k12 žv úr10)*.  
+  * **Jed paralýzy**: výroba OB 15 INT, jedna střela a nebo jeden úspěšný útok zbraní. OB 15 ODL, při neúspěchu paralýza.  
+  * **Jed smrti**: výroba OB 18 INT, jed musí být pozřen, OB 18 ODL, při neúspěchu cíl padne na 0 žv do 4 kol.  
 
 #### Finty MOUDROST
 
@@ -694,21 +695,21 @@ Volnočasové aktivity trvají jeden oddech *(týden volného času)* v civiliza
    2. **Odpoledne** \- od poledne do soumraku.  
    3. **Noc** \- od soumraku do rozbřesku *(svítí hvězdy a měsíce)*.
 2. Během jedné fáze může skupina provést jednu následující akci:  
-   1. **Pohyb** \- přesun zhruba 10km z aktuálního pole na další pole na mapě. V noci a nebo při nepříznivých podmínkách musí navigator skupiny uspět na OB 15 MOU, při neúspěchu skupina zabloudí do jiného pole.  
+   1. **Pohyb** \- přesun z aktuálního pole na další pole na mapě. V noci a nebo při nepříznivých podmínkách musí navigator skupiny uspět na OB 15 MOU, při neúspěchu skupina zabloudí do jiného pole.  
    2. **Prohledání** \- hledání zajímavostí, pokladů, zásob a nebo vstupů do podzemí v aktuálním poli na mapě. Při hledání skrytých prvků a nebo získávání zásob *(každý \+1 zásoba)* musí skupina uspět na OB 15 MOU.  
    3. **Táboření** \- odpočinek, jídlo a obnova schopností. Každá postava spotřebuje jednu zásobu. Pokud si postavy neodpočinou *(netáboří a nebo nemají zásoby)*, alespoň jednou denně, musí uspět na OB 18 ODL, jinak únava k6: *(1-3: -1žv, 4-5: -2žv, 6: -3žv)*.
-3. Na začátku fáze si vypravěč hodí na náhodné setkání *(k6)*, dle aktuálního pole.  
+3. Na začátku fáze si vypravěč tajně hodí na náhodné setkání *(k6)*, dle aktuálního pole.  
    1. **1-3**: žádné setkání, **4-5**: předzvěst náhodného setkání, **6**: náhodné setkání.  
    2. Když padne předzvěst podruhé, nastane náhodné setkání *(typ setkání k6)*.  
-   3. Při hodu na typ setkání *(k6)*, házej s nevýhodou v noci a nebo v nebezpečných oblastech, v bezpečných oblastech *(např.: cesta)* házej s výhodou. *(na nejnižší pozici jsou nebezpečná monstra, na nejvyšší pozici možní spojenci)*.  
+   3. Při hodu na typ setkání *(k6)*, házej s výhodou v noci a nebo v nebezpečných oblastech. *(na nejvyšší pozici náhodného setkání daného pole je něco nebezpečného)*.  
 4. Na začátku nového dne si vypravěč hodí na počasí *(k6)*.  
    1. **1-3**: normální počasí, **4-5**: předzvěst nepříznivého počasí, **6**: nepříznivé počasí.  
    2. Když padne předzvěst podruhé, nastane nepříznivé počasí.  
    3. Nepříznivé počasí *(např.: bouře)*, způsobuje problémy s navigací a komplikuje odpočinek během táboření.  
 5. Rychlejší přesun:  
-   1. **Lehký přesun**: během přesunu po cestě a nebo v lehkém terénu *(např.: pláň)* urazí skupina o jedno pole navíc *(+10km)*.  
-   2. **Celá skupina na jízdních ořích**: během přesunu urazí skupina dvě pole *(20km)*.  
-   3. **Jízda kočárem nebo lodí**: skupina urazí za jednu fázi přesunu až celkem pět polí *(50km, pouze po cestě/vodě)*.
+   1. **Lehký přesun**: během přesunu po cestě a nebo v lehkém terénu *(např.: pláň)* urazí skupina o jedno pole navíc.  
+   2. **Celá skupina na jízdních ořích**: během přesunu urazí skupina až dvě pole.  
+   3. **Jízda kočárem nebo lodí**: skupina urazí za jednu fázi přesunu až celkem pět polí *(pouze po cestě/vodě)*.
 
 ## Průzkum temných stínů
 
@@ -735,7 +736,8 @@ Volnočasové aktivity trvají jeden oddech *(týden volného času)* v civiliza
   * Pokud jsou hráči bez světla, hází vypravěč na časovač potulných monster s výhodou.
 
 ### Pasti v temných stínech
-- Pokud skupina narazí na skrytou past, vypravěč tajně hodí k6 *(pokud je ve skupině přítomný zloděj, tak s výhodou)*.
+- Pokud skupina narazí na skrytou past, vypravěč tajně hodí k6 *(pokud je ve skupině přítomný **zloděj**, tak s **výhodou**)*.
+  * Když je skupina bez světla, hází vypravěč na pasti s nevýhodou.
 - **k6**: **1-3**: skupina spustí past, **4-5**: skupina objeví past, **6**: skupina se pasti vyhne a nebo jí ihned zneškodní.
 - Jestli vypravěč nemá pro past vymyšlený speciální efekt, dává past poškození dle nebezpečí podzemí a nebo průměrné úrovně skupiny **(k6 úr1+, 2k8 úr4+, 3k10 úr7+, 4k12 úr10)**.
 
@@ -774,8 +776,10 @@ Volnočasové aktivity trvají jeden oddech *(týden volného času)* v civiliza
 
 - Jazyky: obecný
 
-- Talenty
+- Talenty:
   1. XXX
+
+- Finty:
 
 - Kouzla T1 
   1. XXX 
