@@ -23,8 +23,6 @@ Verze 0.3.9 - příručka hráče.
 
 [9. Průzkum temných stínů](#průzkum-temných-stínů)
 
-10. Nástroje vypravěče
-
 ## Přehled pravidel
 1. Každá postava ve svém kole může udělat akci a pohyb.
 2. Akce může být například: útok, seslání kouzla, sprint *(další pohyb)*, použití předmětu, manévr a nebo kombinace drobných akcí.
@@ -139,7 +137,7 @@ Verze 0.3.9 - příručka hráče.
 - **Talent(k4):** **1**: *\[+1 k inteligenci, pokud jsi na max, tak dostaneš \+1 k seslání kouzla\]*,  **2**: *\[vyber si navíc jedno další kouzlo z třídy, kterou standardně znáš\]*, **3**: *\[výhoda na seslání jednoho známého kouzla\]*, **4**: *\[získáš kouzelnou hůlku libovolného kouzla, které máš vyzkoumané\]*.
 
 #### 5. **Bard**  
-- **Magický amatér:** můžeš používat všechny svitky a hůlky, seslání přes charisma, při hodu 1 způsobíš kouzelnickou nehodu.
+- **Magický amatér:** můžeš používat všechny svitky a hůlky/žezla, seslání přes charisma, při hodu 1 způsobíš kouzelnickou nehodu.
 - **Inspirace:** hoď charisma OB12, jeden blízký cíl získá inspiraci *(\+k6 k hodům s k20)*, při neúspěchu vyčerpání. Každý max jedna kostka inspirace.
 - **Zlomyslný výsměch**: OB12 charisma, blízký cíl ti musí rozumnět. Cíl dostane psychického poškození a má nevýhodu na další hod *(1k4 úr1+, 2k4 úr4+, 3k4 úr7+, 4k4 úr10)*.  
 - **Muzikant**: máš hudební nástroj *(zdarma k nošení)*. 
@@ -611,7 +609,7 @@ Učení fint trvá jeden oddech *(týden volného času)*. Fintu se můžou post
 - **Alchymické bomby**: nosíš u sebe soupravu na výrobu bomb *(zdarma k nošení)*. Můžeš se pokusit připravit a okamžitě použít bombu. Při selhání se o přípravu bomb můžeš pokusit až po odpočinku *(každá bomba se vyčerpává zvlášť)*.
   * **Záblesková bomba**: OB 9 INT na výrobu, zabírá jeden slot. Lze hodit až na blízkou vzdálenost, všichni v temnotě vidící tvorové, kteří zahlédnou záblesk si musí hodit OB 9 ODL, jinak dočasně oslepnou.  
   * **Kouřová bomba**: OB 12 INT na výrobu, zabírá jeden slot. Lze hodit až na blízkou vzdálenost, v blízké oblasti kolem místa dopadu udělá oblak kouře na 4 kola, který se šíří kolem rohů, všichni uvnitř oblaku jsou oslepení a skrze oblak není vidět.  
-  * **Výbušná bomba**: OB 15 INT na výrobu, zabírá jeden slot. Lze hodit až na blízkou vzdálenost, všichni na dosah od místa dopadu musí hodit OB 15 OBR, jinak je zasáhne výbuch šrapnelu za 3k6.  
+  * **Nástražná bomba**: OB 15 INT na výrobu, zabírá jeden slot. Lze umístit na povrch v dosahu *(po umístění se pohni)*, pokud se nějaký tvor následně přiblíží na dosah od této bomby, všichni 2x na dosah od bomby musí hodit OB 15 OBR, jinak je zasáhne výbuch šrapnelu za 3k6. Bomba se stane po jednom dni inerní.
 
 - **Přetížení**: můžeš se pokusit znovu seslat již vyčerpané kouzlo které znáš, bez ohledu na výsledek tě seslání stojí (k6\*třída kouzla) životů, při neúspěšném seslání se počítá jako kritické selhání.
 
@@ -641,7 +639,7 @@ při neúspěchu vyčerpání *(obnoví se po odpočinku)*.
 
 - **Motivace**: OB 12 CHA, během táboření můžeš pronést motivační řeč, při úspěchu se všem spojencům obnoví štěstí.
 
-- **Jít příkladem**: když zasáhneš nepřítele útokem, můžeš okamžitě hodit OB 12 CHA, při úspěchu bude jeden další útok tvého spojence proti cíli s výhodou *(při neúspěchu vyčerpání)*.
+- **Jít příkladem**: když zasáhneš nepřítele útokem, můžeš okamžitě hodit proti OB 12 CHA, při úspěchu bude jeden další útok tvého spojence proti cíli s výhodou *(při neúspěchu vyčerpání)*.
 
 ## Volnočasové aktivity
 
