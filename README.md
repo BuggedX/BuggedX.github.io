@@ -615,7 +615,7 @@ Učení fint trvá jeden oddech *(týden volného času)*. Fintu se můžou post
 - **Alchymické bomby**: nosíš u sebe soupravu na výrobu bomb *(zdarma k nošení)*. Můžeš se pokusit připravit a okamžitě použít bombu. Při selhání se o přípravu bomb můžeš pokusit až po odpočinku *(každá bomba se vyčerpává zvlášť)*.
   * **Záblesková bomba**: OB 9 INT na přípravu. Lze hodit až na blízkou vzdálenost, všichni v temnotě vidící tvorové, kteří zahlédnou záblesk si musí hodit OB 9 ODL, jinak dočasně oslepnou.  
   * **Kouřová bomba**: OB 12 INT na přípravu. Lze hodit až na blízkou vzdálenost, v blízké oblasti kolem místa dopadu udělá oblak kouře na 4 kola, který se šíří kolem rohů, všichni uvnitř oblaku jsou oslepení a skrze oblak není vidět.  
-  * **Nástražná bomba**: OB 15 INT na přípravu. Lze umístit na povrch na dosahu *(po umístění se pohni, bomba se odjistí na konci tvého tahu)*, pokud se nějaký tvor následně přiblíží na dosah od této bomby, všichni 2x na dosah od bomby musí hodit OB 15 OBR, jinak je zasáhne výbuch šrapnelu za 3k6. Bomba se stane po jednom dni inerní.
+  * **Nástražná bomba**: OB 15 INT na přípravu. Lze umístit na povrch na dosah *(po umístění se pohni, bomba se odjistí na konci tvého tahu)*, pokud se nějaký tvor následně přiblíží na dosah od této bomby, všichni 2x na dosah od bomby musí hodit OB 15 OBR, jinak je zasáhne výbuch šrapnelu za 3k6. Bomba se stane po jednom dni inerní.
 
 - **Přetížení**: můžeš se pokusit znovu seslat již vyčerpané kouzlo které znáš, bez ohledu na výsledek tě seslání stojí (k6\*třída kouzla) životů, při neúspěšném seslání se počítá jako kritické selhání.
 
@@ -655,13 +655,13 @@ Volnočasové aktivity trvají jeden oddech *(týden volného času)* v civiliza
 
 - **Léčebný pobyt**: zaplať 50 zl, po dokončení se zbavíš všech jizev, otrav a nemagických nemocí. Pokud ti chybí končetiny, tak získáš protézy. Jestli sis vyléčil alespoň jednu jizvu, hoď znovu všemi kostkami životů, pokud je nový výsledek vyšší než starý, zvýší se ti životy na novou hodnotu, jinak zůstanou na původní hodnotě.
 
-- **Přivýdělek**: popiš jak si přivyděláš, OB 12 *(+ libovolná vhodná vlastnost)*, pokud máš vhodnou profesi, házej s výhodou. Při úspěchu získáš k6 \* 5 zlatých.
+- **Přivýdělek**: popiš jak si přivyděláš, OB 12 *(vhodná vlastnost)*, pokud máš vhodnou profesi, házej s výhodou. Při úspěchu získáš k6 \* 5 zlatých.
 
-- **Učení nové dovednosti**: musíš najít vhodného učitele *(např.: elfí letec \-\> létání s obří vážkou)*, cena za naučení je standardně 50 zl, OB 15 *( \+ vhodná vlastnost)* k naučení.
+- **Učení nové dovednosti**: musíš najít vhodného učitele *(např.: elfí letec \-\> létání s obří vážkou)*, cena za naučení je standardně 50 zl, OB 12 *(vhodná vlastnost)* k naučení.
 
 - **Trénink**: utratíš 100 zl, po dokončení popiš jak a kde tvá postava trénuje, následně získáš k6 zkušeností. Pokud máš nižší úroveň než je průměr skupiny, házíš s výhodou.
 
-- **Psaní svitků**: pokusíš se o vyrobení svitku ze známého kouzla, OB *(10+třída kouzla)*, cena za pokus *(30 zl\*třída kouzla)*, pouze v civilizaci, až 3 pokusy za jeden oddech. Pouzdro se svitkem zabírá jeden slot a svitek je vyčerpán při pokusu o seslání.
+- **Psaní svitků**: pokusíš se o vyrobení svitku ze známého kouzla, OB *(10+třída kouzla)* INT, cena za pokus *(30 zl\*třída kouzla)*, pouze v civilizaci, až 3 pokusy za jeden oddech. Pouzdro se svitkem zabírá jeden slot a svitek je vyčerpán při pokusu o seslání.
 
 - **Arkánokutilství**: pokusíš se vytvořit magické předměty, pouze v civilizaci, musíš nakoupit suroviny za zlaťáky. Po světě můžeš nacházet nové schémata.   
 \- **Replikace předmětu**: OB 18 INT, musíš zaplatit půlku ceny magického předmětu, při úspěchu získáš duplikát.
