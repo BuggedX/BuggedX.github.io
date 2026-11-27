@@ -26,22 +26,23 @@ Verze 0.3.9 - příručka hráče.
 ## Přehled pravidel
 1. Každá postava ve svém kole může udělat akci a pohyb.
 2. Akce může být například: útok, seslání kouzla, sprint *(další pohyb)*, použití předmětu, manévr a nebo kombinace drobných akcí.
-3. Vzdálenosti jsou rozlišeny na tři skupiny: **na dosah**, **blízko** *(do 10 m)* a **daleko** *(na dohled, do ±100 m)*. 
-4. Pohyb je až ***10m*** za kolo *(do blízké vzdálenosti)*, může být libovolně rozdělen. Při lezení, plavání a nebo v obtížném terénu se pohybuješ poloviční rychlostí *(zaokrouhluje se dolů).*
-5. Skrze pozice spojenců se můžeš pohnout libovolně, u nepřátel je potřeba hod na sílu nebo obratnost.
-6. Vypravěč může požadovat hod kostkou *(k20\+bonus),* když akce může mít negativní následky, vyžaduje zručnost a nebo když je postava tlačena časem. Standardně je obtížnost OB12.
-7. Vlastnosti mají hodnotu, které se říká *bonus*, který se pak přidává k hodům kostkou *k20* a dalším schopnostem:  
+3. Vzdálenosti jsou rozlišeny na tři skupiny: **na dosah**, **blízko** *(do ±10 m)* a **daleko** *(na dohled, do ±100 m)*. 
+4. Během pohybu se můžeš pohnout až do blízké vzdálenosti *(±10 m)*, pohyb může být libovolně rozdělen. Při lezení, plavání a nebo v obtížném terénu se pohybuješ poloviční rychlostí.*
+   1. Skrze pozice spojenců se můžeš pohnout libovolně, u nepřátel je potřeba hod na sílu nebo obratnost.
+5. Vypravěč může požadovat hod kostkou *(k20\+bonus),* když akce může mít negativní následky, vyžaduje zručnost a nebo když je postava tlačena časem. Standardně je obtížnost OB12.
+6. Vlastnosti mají hodnotu, které se říká *bonus*, který se pak přidává k hodům kostkou *k20* a dalším schopnostem:  
    1. **Síla**: útoky zblízka, nosnost a atletika.  
    2. **Obratnost**: útoky na dálku, zlodějina a nenápadnost.  
    3. **Odolnost**: životy a houževnatost.  
    4. **Inteligence**: znalosti a magie.  
    5. **Moudrost**: vnímání, přežití a víra.  
    6. **Charisma**: síla osobnosti a přesvědčování.
+7. Postavy mají omezenou nosnost *(10+síla slotů)* a musí si vést **inventář**, většina standardních předmětů zabírá jeden slot pokud není uvedeno jinak. Předměty, u který je napsáno: *zdarma k nošení*, nezabírají sloty a píšou se volně pod inventář.
 8. Postava může získat vlivem schopnosti nebo fikční situace **výhodu** a nebo **nevýhodu** na určitou akci, v takovém případě se hodí dvěma kostkami a vybere se lepší výsledek/horší výsledek.
 9. **Kritický úspěch** je když na kostce *k20* padne čistých **20** *(před přičtením bonusu)*, u útoku a kouzel se zdvojnásobí počet kostek zranění *(nebo jiný numerický efekt)*. Při kritickém neúspěchu *(výsledek **1** na k20)* akce selže s extra konsekvencemi.
 10. Při **útoku** se nejdřív hází na **trefu** *(k20\+bonus)*, pokud je výsledné číslo stejné a nebo větší jak obrana *(třída zbroje, TZ)* protivníka, útok **zraňuje** životy cíle, kostkou zbraně *(k4, k6, k8, k10, k12)*.
 11. **Smrt a umírání**, při 0 životech upadá postava do bezvědomí a začne umírat. Vypravěč hodí *k4\+odolnost*, tolik kol zbývá postavě do smrti. Postava si každé kolo hodí čistě *k20*, při kritickém úspěchu se probouzí s jedním životem, jinak umírá dál.
-    1. Spojenci na dosah se mohou pokusit o **stabilizaci**: *(k20\+ inteligence)*, OB 15, při úspěchu zůstává postava v bezvědomí a na 0 životech, ale už neumírá. Při vyléčení alespoň jednoho životu se postava probouzí.
+    1. Spojenci na dosah se mohou pokusit o **stabilizaci**: *(k20\+inteligence)*, OB 15, při úspěchu zůstává postava v bezvědomí a na 0 životech, ale už neumírá. Při vyléčení alespoň jednoho životu se postava probouzí.
     2. Pokaždé když postava začne umírat *(0 životů)*, získá jednu jizvu, **jizva** zabírá jedno inventářové pole *(absolvuj léčebný pobyt v civilizaci k odstranění jizvy)*.
 12. V temných stínech *(podzemí)* je potřeba mít **rozsvícené světlo**: pochodeň, lucerna a nebo kouzelné světlo vydrží **30 minut** **reálného času**. Temnota je smrtící *(nevýhody na všechno, monstra výhody)*.
 13. **Iniciativa**, při začátku souboje si každý hodí *k20\+obratnost*, ten s nejvyšší hodnotou začíná a po něm následuje hráč pro jeho levici *(po směru hodin kolem stolu)*.
@@ -60,7 +61,7 @@ Verze 0.3.9 - příručka hráče.
 
 ### Co je známé?
 
-- V říši jsou nejpočetnější lidé, po nich následují trpaslíci a pak elfové. Ostatní rasy jsou početně zanedbatelné. Zelenokožci *(orkové a goblini)* nejsou v civilizovaných městech vítáni.
+- V říši jsou nejpočetnější lidé, po nich následují trpaslíci a pak elfové. Ostatní rasy jsou početně zanedbatelné. Skřeti *(orkové a goblini)* nejsou v civilizovaných městech vítáni.
 - Říše je obklopena nehostinnými ledovými pustinami na severu, pouštěmi a horami na západě, divokou džunglí na jihu a inkoustovým mořem na východě.
 - Pomalu se začínají rozvíjet metody střelného prachu, parních strojů a vzducholodí, které kombinují magii a technologii.
 - Život mimo civilizovaná města je nebezpečný, na cestách číhají bandité a divočinou se potulují zlá monstra.
@@ -227,7 +228,7 @@ Verze 0.3.9 - příručka hráče.
 - **Zločinec**: živil ses nelegální činností, máš tetování zlodějského cechu.
 
 Drobné předměty získané ze zázemí jsou zdarma k nošení.
-*Po domluvě s vypravěčem si můžeš vytvořit vlastní zázemí, např.: námořník, farmář*
+*Po domluvě s vypravěčem si můžeš vytvořit vlastní zázemí, např.: námořník, cechovní řemeslník a nebo farmář*
 
 ### **Jazyky:**  
 
@@ -245,10 +246,10 @@ Drobné předměty získané ze zázemí jsou zdarma k nošení.
 *Výběr božstva je povinný jen pro kněze.*  
 
 1. **Zákonné:**
-   1. **Svaté světlo** \[ **☀** \] *(spravedlnost a čest)*.  
+   1. **Svaté světlo** \[ **Δ** \] *(spravedlnost a čest)*.  
       1. Nařízení: *jednej vždy čestně, mluv pravdu a chraň slabé.*
       2. Hříchy: *použití lsti, podvodu a nebo porušení svého slova.*
-   2. **Inženýrka stvoření** \[ **⚙** \] *(předměty a průmysl)*.
+   2. **Inženýrka stvoření** \[ **⛭** \] *(předměty a průmysl)*.
       1. Nařízení: *tvoř, stav a udržuj předměty, budovy a stroje v dokonalém stavu.*
       2. Hříchy: *odfláknutá výroba a zanedbání údržby.*
 2. **Neutrální:**
