@@ -245,10 +245,10 @@ Drobné předměty získané ze zázemí jsou zdarma k nošení.
 *Výběr božstva je povinný jen pro kněze.*  
 
 1. **Zákonné:**
-   1. **Svaté světlo** \[ **Δ** \] *(spravedlnost a čest)*.  
+   1. **Svaté světlo** \[ **☀** \] *(spravedlnost a čest)*.  
       1. Nařízení: *jednej vždy čestně, mluv pravdu a chraň slabé.*
       2. Hříchy: *použití lsti, podvodu a nebo porušení svého slova.*
-   2. **Inženýrka stvoření** \[ **§** \] *(předměty a průmysl)*.
+   2. **Inženýrka stvoření** \[ **⚙** \] *(předměty a průmysl)*.
       1. Nařízení: *tvoř, stav a udržuj předměty, budovy a stroje v dokonalém stavu.*
       2. Hříchy: *odfláknutá výroba a zanedbání údržby.*
 2. **Neutrální:**
