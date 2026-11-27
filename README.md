@@ -613,9 +613,9 @@ Učení fint trvá jeden oddech *(týden volného času)*. Fintu se můžou post
 #### Finty INTELIGENCE
 
 - **Alchymické bomby**: nosíš u sebe soupravu na výrobu bomb *(zdarma k nošení)*. Můžeš se pokusit připravit a okamžitě použít bombu. Při selhání se o přípravu bomb můžeš pokusit až po odpočinku *(každá bomba se vyčerpává zvlášť)*.
-  * **Záblesková bomba**: OB 9 INT na výrobu, zabírá jeden slot. Lze hodit až na blízkou vzdálenost, všichni v temnotě vidící tvorové, kteří zahlédnou záblesk si musí hodit OB 9 ODL, jinak dočasně oslepnou.  
-  * **Kouřová bomba**: OB 12 INT na výrobu, zabírá jeden slot. Lze hodit až na blízkou vzdálenost, v blízké oblasti kolem místa dopadu udělá oblak kouře na 4 kola, který se šíří kolem rohů, všichni uvnitř oblaku jsou oslepení a skrze oblak není vidět.  
-  * **Nástražná bomba**: OB 15 INT na výrobu, zabírá jeden slot. Lze umístit na povrch v dosahu *(po umístění se pohni)*, pokud se nějaký tvor následně přiblíží na dosah od této bomby, všichni 2x na dosah od bomby musí hodit OB 15 OBR, jinak je zasáhne výbuch šrapnelu za 3k6. Bomba se stane po jednom dni inerní.
+  * **Záblesková bomba**: OB 9 INT na přípravu. Lze hodit až na blízkou vzdálenost, všichni v temnotě vidící tvorové, kteří zahlédnou záblesk si musí hodit OB 9 ODL, jinak dočasně oslepnou.  
+  * **Kouřová bomba**: OB 12 INT na přípravu. Lze hodit až na blízkou vzdálenost, v blízké oblasti kolem místa dopadu udělá oblak kouře na 4 kola, který se šíří kolem rohů, všichni uvnitř oblaku jsou oslepení a skrze oblak není vidět.  
+  * **Nástražná bomba**: OB 15 INT na přípravu. Lze umístit na povrch na dosahu *(po umístění se pohni, bomba se odjistí na konci tvého tahu)*, pokud se nějaký tvor následně přiblíží na dosah od této bomby, všichni 2x na dosah od bomby musí hodit OB 15 OBR, jinak je zasáhne výbuch šrapnelu za 3k6. Bomba se stane po jednom dni inerní.
 
 - **Přetížení**: můžeš se pokusit znovu seslat již vyčerpané kouzlo které znáš, bez ohledu na výsledek tě seslání stojí (k6\*třída kouzla) životů, při neúspěšném seslání se počítá jako kritické selhání.
 
