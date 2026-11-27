@@ -569,7 +569,7 @@ Drobné předměty získané ze zázemí jsou zdarma k nošení.
 
 - **Vyhoštění**: \[*Svaté světlo,* okamžité, blízko\], modlitbou pošleš tvora úrovně 7 a nižší, z jiné dimenze, zpět do jeho původní dimenze. 
 - **Najdi předmět**: \[*Inženýrka stvoření*, soustředění, daleko\], svatá energie ti ukáže směr k hledanému předmětu, předmět může být obecné povahy *(např: schody, meč)* a nebo specifické povahy, k hledání specifického předmětu však musíš vědět jak vypadá.  
-- **Forma šelmy**: \[*Matka příroda*, 6 kol, na sebe\], se svým vybavením se proměníš na velkou magickou šelmu. Když padnou ŽV šelmy na 0, proměníš se zpět. *Šelma: TZ: 14, ŽV: 4k6+4, pohyb: 2x blízká, útk: \+4 k6 magické poškození, výhody na útok pokud je na dosah od nepřítele tvůj spojenec, nemůžeš kouzlit*.   
+- **Forma šelmy**: \[*Matka příroda*, 6 kol, na sebe\], se svým vybavením se proměníš na velkou magickou šelmu. Když padnou ŽV šelmy na 0, proměníš se zpět. *Šelma: ÚR: 4, TZ: 14, ŽV: 4k6+4, pohyb: 2x blízká, útk: \+4 k6 magické poškození, výhody na útok pokud je na dosah od nepřítele tvůj spojenec, nemůžeš kouzlit*.   
 - **Rozptýlení magie**: \[*Strážce vědění*, okamžité, blízko\], jedno kouzlo nebo kouzelný efekt, který vidíš, okamžitě končí.  
 - **Vysátí života**: \[*Velký plenitel*, okamžité, na dosah\], živému cíli způsobíš k12 magického poškození a vylečíš se za počet životů, který je rovný způsobenému poškození.   
 - **Našeptat**: \[*Temná vědma*, okamžité, na dosah\], cíli zašeptáš do ucha a vložíš mu do hlavy krátkou falešnou vzpomínku *(popiš)*. Cíl od teď věří vzpomínce a jedná, jako by byla skutečná. Při selhání kouzla vloží vypravěč jednu falešnou vzpomínku do tvé mysli.  
