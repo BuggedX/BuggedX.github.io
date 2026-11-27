@@ -27,9 +27,12 @@ Verze 0.3.9 - příručka hráče.
 1. Každá postava ve svém kole může udělat akci a pohyb.
 2. Akce může být například: útok, seslání kouzla, sprint *(další pohyb)*, použití předmětu, manévr a nebo kombinace drobných akcí.
 3. Vzdálenosti jsou rozlišeny na tři skupiny: **na dosah**, **blízko** *(do ±10 m)* a **daleko** *(na dohled, do ±100 m)*. 
-4. Během pohybu se můžeš pohnout až do blízké vzdálenosti *(±10 m)*, pohyb může být libovolně rozdělen. Při lezení, plavání a nebo v obtížném terénu se pohybuješ poloviční rychlostí.*
+4. Během pohybu se můžeš pohnout až do blízké vzdálenosti *(±10 m)*, pohyb může být libovolně rozdělen.
    1. Skrze pozice spojenců se můžeš pohnout libovolně, u nepřátel je potřeba hod na sílu nebo obratnost.
-5. Vypravěč může požadovat hod kostkou *(k20\+bonus),* když akce může mít negativní následky, vyžaduje zručnost a nebo když je postava tlačena časem. Standardně je obtížnost OB12.
+   2. Při lezení, plavání a nebo v obtížném terénu se pohybuješ poloviční rychlostí.
+5. Vypravěč může požadovat hod kostkou *(k20\+bonus),* když akce může mít negativní následky, vyžaduje zručnost a nebo když je postava tlačena časem. 
+   1. Standardně je obtížnost OB12.
+   2. K úspěchu je potřeba aby výsledek byl stejný a nebo vyšší než obtížnost *(OB)*.
 6. Vlastnosti mají hodnotu, které se říká *bonus*, který se pak přidává k hodům kostkou *k20* a dalším schopnostem:  
    1. **Síla**: útoky zblízka, nosnost a atletika.  
    2. **Obratnost**: útoky na dálku, zlodějina a nenápadnost.  
@@ -37,9 +40,11 @@ Verze 0.3.9 - příručka hráče.
    4. **Inteligence**: znalosti a magie.  
    5. **Moudrost**: vnímání, přežití a víra.  
    6. **Charisma**: síla osobnosti a přesvědčování.
-7. Postavy mají omezenou nosnost *(10+síla slotů)* a musí si vést **inventář**, většina standardních předmětů zabírá jeden slot pokud není uvedeno jinak. Předměty, u který je napsáno: *zdarma k nošení*, nezabírají sloty a píšou se volně pod inventář.
+7. Postavy mají omezenou nosnost *(10+síla slotů)* a musí si vést **inventář**, většina standardních předmětů zabírá jeden slot pokud není uvedeno jinak.
+   1. Předměty, u který je napsáno: **zdarma k nošení**, nezabírají sloty a píšou se volně pod inventář.
 8. Postava může získat vlivem schopnosti nebo fikční situace **výhodu** a nebo **nevýhodu** na určitou akci, v takovém případě se hodí dvěma kostkami a vybere se lepší výsledek/horší výsledek.
-9. **Kritický úspěch** je když na kostce *k20* padne čistých **20** *(před přičtením bonusu)*, u útoku a kouzel se zdvojnásobí počet kostek zranění *(nebo jiný numerický efekt)*. Při kritickém neúspěchu *(výsledek **1** na k20)* akce selže s extra konsekvencemi.
+9. **Kritický úspěch** je když na kostce *k20* padne čistých **20** *(před přičtením bonusu)*, u útoku a kouzel se zdvojnásobí počet kostek zranění *(nebo jiný numerický efekt)*. 
+   1. Při kritickém neúspěchu *(výsledek **1** na k20)* akce selže s extra konsekvencemi.
 10. Při **útoku** se nejdřív hází na **trefu** *(k20\+bonus)*, pokud je výsledné číslo stejné a nebo větší jak obrana *(třída zbroje, TZ)* protivníka, útok **zraňuje** životy cíle, kostkou zbraně *(k4, k6, k8, k10, k12)*.
 11. **Smrt a umírání**, při 0 životech upadá postava do bezvědomí a začne umírat. Vypravěč hodí *k4\+odolnost*, tolik kol zbývá postavě do smrti. Postava si každé kolo hodí čistě *k20*, při kritickém úspěchu se probouzí s jedním životem, jinak umírá dál.
     1. Spojenci na dosah se mohou pokusit o **stabilizaci**: *(k20\+inteligence)*, OB 15, při úspěchu zůstává postava v bezvědomí a na 0 životech, ale už neumírá. Při vyléčení alespoň jednoho životu se postava probouzí.
