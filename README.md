@@ -404,22 +404,24 @@ Drobné předměty získané ze zázemí jsou zdarma k nošení.
 
 #### **Kouzelnická kouzla T1**:  
 
-- **Detekce magie**: \[soustředění, blízko\], cítíš přítomnost blízké magie, po dvou kolech rozeznáš obecné vlastnosti.  
-- **Hořící ruce**: \[okamžité, blízko\], vychrlíš kužel plamene do blízké oblasti, všichni v oblasti dostanou k6 poškození, hořlavé předměty se vznítí.  
-- **Jedovatý výstřik**: \[okamžitě, blízko\], zasažený cíl dostane k4 magického poškození a je otrávený (odolnost vs hod seslání, nevýhody hody s k20).  
-- **Kouzelnická zbraň**: \[8 kol, na sebe\], tvá hůl způsobuje k6 magického poškození a útočíš s ní pomocí sesílacího bonusu.  
-- **Levitující disk**: \[8 kol, blízko\], vytvoř disk, který unese až 20 slotů věcí po dobu 8 kol. Nedokáže překonávat propasti.  
-- **Magická střela**: \[okamžité, daleko\], vystřelíš zářící střelu magické energie, cíl dostane k6 magického poškození.  
-- **Mágova zbroj**: \[8 kol, na sebe\], průhledná vrstva energie chrání tvé tělo, tvá TZ je 14 (18 při kritickém úspěchu).  
-- **Nemrtvost**: \[soustředění, na dosah\], ostatky povstanou jako umrlec: *ÚR: 0, TZ: 10, ŽV: k3, útk \+0 k4*, pak se rozpadnou na prach.  
-- **Očarování osoby**: \[8 dní, blízko\], jeden blízký humanoid úrovně 3 a nižší, k tobě bude přátelský po 8 dní nebo dokud mu ty a nebo tví spojenci neublíží. Po skončení si je cíl vědom toho, že byl očarován.  
-- **Pomalý pád**: \[okamžité *(reakce na pád)*, na sebe\], rychlost tvého pádu se okamžitě zpomalí, dokud bezpečně nepřistaneš.  
-- **Poplach**: \[8 hodin, na dosah\], dotkni se předmětu a po dobu trvání budeš vědět, pokud se k němu přiblíží jiný než vybraný tvor.  
-- **Spánek**: \[okamžité, blízko\], živí tvorové v blízké oblasti okamžitě usnou pokud jsou úrovně 3 a nižší. Probudí se pokud jsou zraněni a nebo je s nimi zatřeseno.  
-- **Světlo**: \[30 minut, na dosah\], jeden předmět začne svítit jasným světlem na blízkou vzdálenost.  
-- **Vzduch**: \[8 kol, na sebe\], vzduchová bublina kolem hlavy ti umožňuje dýchat v nehostinných podmínkách.  
-- **Zapečetit**: \[8 kol, blízko\], zavřeš jeden průchod, k otevření musí tvor silou přehodit tvůj hod na seslání.  
-- **Zestárnutí**: \[okamžitě, na dosah\], neživý předmět až do velikosti koně zestárne o 100 let.  
+1. **Detekce magie**: \[soustředění, blízko\], cítíš přítomnost blízké magie, po dvou kolech rozeznáš obecné vlastnosti.  
+2. **Hořící ruce**: \[okamžité, blízko\], vychrlíš kužel plamene do blízké oblasti, všichni v oblasti dostanou k6 poškození, hořlavé předměty se vznítí.  
+3. **Jedovatý výstřik**: \[okamžitě, blízko\], zasažený cíl dostane k4 magického poškození a je otrávený (odolnost vs hod seslání, nevýhody hody s k20).  
+4. **Kouzelnická zbraň**: \[8 kol, na sebe\], tvá hůl způsobuje k6 magického poškození a útočíš s ní pomocí sesílacího bonusu.  
+5. **Levitující disk**: \[8 kol, blízko\], vytvoř disk, který unese až 20 slotů věcí po dobu 8 kol. Nedokáže překonávat propasti.
+6. **Magická střela**: \[okamžité, daleko\], vystřelíš zářící střelu magické energie, cíl dostane k6 magického poškození.  
+7. **Mágova zbroj**: \[8 kol, na sebe\], průhledná vrstva energie chrání tvé tělo, tvá TZ je 14 (18 při kritickém úspěchu).  
+8. **Nemrtvost**: \[soustředění, na dosah\], ostatky povstanou jako umrlec: *ÚR: 0, TZ: 10, ŽV: k3, útk \+0 k4*, pak se rozpadnou na prach.  
+9. **Očarování osoby**: \[8 dní, blízko\], jeden blízký humanoid úrovně 3 a nižší, k tobě bude přátelský po 8 dní nebo dokud mu ty a nebo tví spojenci neublíží. Po skončení si je cíl vědom toho, že byl očarován.  
+10. **Odhalit**: \[okamžité, blízko\], ukončíš všechny efekty neviditelnosti v tvé blízkosti, uvědomíš si přítomnost a lokaci skrývajících se tvorů.
+11. **Pomalý pád**: \[okamžité *(reakce na pád)*, na sebe\], rychlost tvého pádu se okamžitě zpomalí, dokud bezpečně nepřistaneš.  
+12. **Poplach**: \[8 hodin, na dosah\], dotkni se předmětu a po dobu trvání budeš vědět, pokud se k němu přiblíží jiný než vybraný tvor.  
+13. **Spánek**: \[okamžité, blízko\], živí tvorové v blízké oblasti okamžitě usnou pokud jsou úrovně 3 a nižší. Probudí se pokud jsou zraněni a nebo je s nimi zatřeseno.  
+14. **Světlo**: \[30 minut, na dosah\], jeden předmět začne svítit jasným světlem na blízkou vzdálenost.  
+15. **Šepot větru**: \[okamžité, daleko\], pošleš krátkou zprávu šeptem po větru do uší cíle.
+16. **Vzduch**: \[8 kol, na dosah\], vzduchová bublina kolem hlavy umožňuje dýchat v nehostinných podmínkách.  
+17. **Zapečetit**: \[8 kol, blízko\], zavřeš jeden průchod, k otevření musí tvor silou přehodit tvůj hod na seslání.  
+18. **Zestárnutí**: \[okamžitě, na dosah\], neživý předmět až do velikosti koně zestárne o 100 let.  
 
 ##### **Kouzelnické nehody k6 T1:**
 
@@ -449,24 +451,24 @@ Drobné předměty získané ze zázemí jsou zdarma k nošení.
 
 [Zpět na kouzla](#kouzla)
 
-- **Arkánová baráž**: \[okamžité, daleko\], vystřelíš 3 malé magické střely zraňující za k4, cíl a nebo cíle musí být určeny před poškozením.  
-- **Agonie**: \[soustředění, daleko\], tvor kterého vidíš, úrovně 5 a nižší je přemožen agonizující bolestí. Cíl musí v jeho tahu uspět v odolnosti vs hod kouzla *(poslední soustředění)*, při neúspěchu se nemůže pohybovat ani dělat žádné akce.  
-- **Čtení myšlenek**: \[soustředění, blízko\], nakoukneš do mysli tvora, kterého vidíš v dosahu. Každé kolo zjistíš aktuální myšlenky, tvor si ve svém tahu hodí na moudrost vs hod seslání kouzla, při úspěchu si uvědomí tvou přítomnost v mysli a kouzlo končí.
-- **Fantom**: \[okamžité, blízko\], v mysli tvora úrovně 5 a nižší vytvoříš iluze jeho nejtemnějších nočních můr, cíl musí okamžitě ověřit svou morálku, při neúspěchu uteče nebo se vzdá *(OB15 moudrost)*.
-- **Kyselinový šíp**: \[soustředění, daleko\], vystřelíš magickou korozivní střelu, způsobí k6 poškození a pak každé kolo dalších k6.  
-- **Levitace**: \[soustředění, na sebe\], začneš se vznášet a každé kolo se svým pohybem můžeš pohnout vertikálně *(nahoru a dolu)*, k horizontálnímu pohybu se musíš odrazit od pevného předmětu.  
-- **Magnet**: \[8 kol, na dosah\], jeden předmět o maximální velikosti koně se stane magnetickým a přitahuje k sobě menší magnetické objekty v blízkosti. Pokud se objekt může pohybovat, je přitáhnut k většímu magnetickému objektu v blízkosti. Tvorové *(z kovu nebo s kovovou zbrojí)* musí hodit na sílu vs hod kouzla k odolání přitáhnutí.  
-- **Mlžný krok**: \[okamžité, blízko\], ztratíš se v obláčku kouře a odteleportuješ se na volné místo až do blízké vzdálenosti.  
-- **Neviditelnost**: \[8 kol, na dosah\], tvor kterého se dotkneš se zneviditelní, skončí předčasně, když cíl zaútočí nebo kouzlí.  
-- **Pavučina**: \[8 kol, daleko\], vytvoříš hustou pavučinou krychli o velikosti blízké oblasti v dohledu, chycený tvor musí uspět na sílu vs hod kouzla, jinak je uvězněn *(žádný pohyb, nevýhody na všechny akce kromě vyproštění*). 
-- **Spalující paprsek**: \[okamžité, daleko\], vystřelíš paprsek, který dává 2k6 magického poškození a zapaluje hořlavé předměty. 
-- **Tahej nebo Tlač**: \[okamžité, blízko\], pohneš předmětem o maximální velikosti člověka a nebo tvorem úrovně 5 a nižší o blízkou vzdálenost, jestli je cíl ukotvený tak, že s ním nelze volně pohybovat, tak je seslání kouzla OB18. 
-- **Ticho**: \[soustředění, daleko\], magická krychle o velikosti blízké oblasti, všichni uvnitř ohluchnou a nemůžou udělat žádný zvuk.  
-- **Zadrž osobu**: \[soustředění, blízko\], magicky paralyzuješ osobu *(humanoida)* úrovně 5 a nižší, kterou vidíš, v aktuální pozici.  
-- **Zafixovat předmět**: \[8 kol, na dosah\], předmět o váze maximálně 2,5kg zůstane zafixovaný v aktuální pozici, unese max 2500kg.  
-- **Zaklepání**: \[okamžité, blízko\], s velmi hlasitým bouchnutím se otevřou jedny zavřené dveře, brána, poklop a nebo truhla. Překoná všechny nemagické zámky a bariéry. Přebije kouzlo zapečetit.  
-- **Změň svou podobu**: \[8 kol, na sebe\], libovolně změníš svou podobu *(výška, šířka, rasa, hlas, rysy)* a vzhled oblečení/vybavení.  
-- **Zrcadlové obrazy**: \[8 kol, na sebe\], vytvoříš dvě iluze svých duplikátů, duplikáty tě obklopí a napodobují. Útok proti tobě automaticky netrefí a jeden duplikát zmizí. Po zmizení posledního duplikátu kouzlo končí.  
+1. **Arkánová baráž**: \[okamžité, daleko\], vystřelíš 3 malé magické střely zraňující za k4, cíl a nebo cíle musí být určeny před poškozením.  
+2. **Agonie**: \[soustředění, daleko\], tvor kterého vidíš, úrovně 5 a nižší je přemožen agonizující bolestí. Cíl musí v jeho tahu uspět v odolnosti vs hod kouzla *(poslední soustředění)*, při neúspěchu se nemůže pohybovat ani dělat žádné akce.  
+3. **Čtení myšlenek**: \[soustředění, blízko\], nakoukneš do mysli tvora, kterého vidíš v dosahu. Každé kolo zjistíš aktuální myšlenky, tvor si ve svém tahu hodí na moudrost vs hod seslání kouzla, při úspěchu si uvědomí tvou přítomnost v mysli a kouzlo končí.
+4. **Fantom**: \[okamžité, blízko\], v mysli tvora úrovně 5 a nižší vytvoříš iluze jeho nejtemnějších nočních můr, cíl musí okamžitě ověřit svou morálku, při neúspěchu uteče nebo se vzdá *(OB15 moudrost)*.
+5. **Kyselinový šíp**: \[soustředění, daleko\], vystřelíš magickou korozivní střelu, způsobí k6 poškození a pak každé kolo dalších k6.  
+6. **Levitace**: \[soustředění, na sebe\], začneš se vznášet a každé kolo se svým pohybem můžeš pohnout vertikálně *(nahoru a dolu)*, k horizontálnímu pohybu se musíš odrazit od pevného předmětu.  
+7. **Magnet**: \[8 kol, na dosah\], jeden předmět o maximální velikosti koně se stane magnetickým a přitahuje k sobě menší magnetické objekty v blízkosti. Pokud se objekt může pohybovat, je přitáhnut k většímu magnetickému objektu v blízkosti. Tvorové *(z kovu nebo s kovovou zbrojí)* musí hodit na sílu vs hod kouzla k odolání přitáhnutí.  
+8. **Mlžný krok**: \[okamžité, blízko\], ztratíš se v obláčku kouře a odteleportuješ se na volné místo až do blízké vzdálenosti.  
+9. **Neviditelnost**: \[8 kol, na dosah\], tvor kterého se dotkneš se zneviditelní, skončí předčasně, když cíl zaútočí nebo kouzlí.  
+10. **Pavučina**: \[8 kol, daleko\], vytvoříš hustou pavučinou krychli o velikosti blízké oblasti v dohledu, chycený tvor musí uspět na sílu vs hod kouzla, jinak je uvězněn *(žádný pohyb, nevýhody na všechny akce kromě vyproštění*). 
+11. **Spalující paprsek**: \[okamžité, daleko\], vystřelíš paprsek, který dává 2k6 magického poškození a zapaluje hořlavé předměty. 
+12. **Tahej nebo Tlač**: \[okamžité, blízko\], pohneš předmětem o maximální velikosti člověka a nebo tvorem úrovně 5 a nižší o blízkou vzdálenost, jestli je cíl ukotvený tak, že s ním nelze volně pohybovat, tak je seslání kouzla OB18. 
+13. **Ticho**: \[soustředění, daleko\], magická krychle o velikosti blízké oblasti, všichni uvnitř ohluchnou a nemůžou udělat žádný zvuk.  
+14. **Zadrž osobu**: \[soustředění, blízko\], magicky paralyzuješ osobu *(humanoida)* úrovně 5 a nižší, kterou vidíš, v aktuální pozici.  
+15. **Zafixovat předmět**: \[8 kol, na dosah\], předmět o váze maximálně 2,5kg zůstane zafixovaný v aktuální pozici, unese max 2500kg.  
+16. **Zaklepání**: \[okamžité, blízko\], s velmi hlasitým bouchnutím se otevřou jedny zavřené dveře, brána, poklop a nebo truhla. Překoná všechny nemagické zámky a bariéry. Přebije kouzlo zapečetit.  
+17. **Změň svou podobu**: \[8 kol, na sebe\], libovolně změníš svou podobu *(výška, šířka, rasa, hlas, rysy)* a vzhled oblečení/vybavení.  
+18. **Zrcadlové obrazy**: \[8 kol, na sebe\], vytvoříš dvě iluze svých duplikátů, duplikáty tě obklopí a napodobují. Útok proti tobě automaticky netrefí a jeden duplikát zmizí. Po zmizení posledního duplikátu kouzlo končí.  
 
 ##### **Kouzelnické nehody k6 T2-T3:**
 
@@ -481,24 +483,24 @@ Drobné předměty získané ze zázemí jsou zdarma k nošení.
 
 [Zpět na kouzla](#kouzla)
 
-- **Bariéra proti střelám**: \[soustředění, na sebe\], vytvoříš bariéru, která kryje tebe a všechny na dosah od tebe, bariéra se hýbe s tebou. Všechny nemagické projektily jsou neškodně odraženy od bariéry.  
-- **Identifikace**: \[okamžité, na dosah\], objevíš všechny magické vlastnosti předmětu. Při seslání více než jednou za odpočinek, považuj neúspěšné seslání za kouzelnou nehodu.  
-- **Iluze**: \[soustředění, daleko\], vytvoříš přesvědčivou viditelnou a slyšitelnou iluzi *(může zaplnit až krychli o blízké velikosti)*. Iluze nezraňuje, ale tvorové, kteří jí uvěří se chovají jako by byla reálná. Tvor, který prozkoumá iluzi musí uspět v moudrosti proti hodu na seslání kouzla iluze, při úspěchu iluzi prohlédne. Dotknutí se iluze také okamžitě odhalí její falešnou náturu.  
-- **Létání**: \[8 kol, na sebe\], vzneseš se do vzduchu, po dobu trvání můžeš poletovat svým pohybem o blízkou vzdálenost a můžeš se libovolně vznášet.  
-- **Mluvení s mrtvými**: \[okamžité, na dosah\], mrtvé tělo odpoví na tři tvé otázky *(postupně)*, vypravěč musí pravdivě odpovědět na každou z nich ANO nebo NE. Při seslání více než jednou za odpočinek, považuj neúspěšné seslání za kouzelnou nehodu.  
-- **Oblak střepů**: \[soustředění, daleko\], krychle o blízké velikosti se zaplní vířícím oblakem střepů, všichni tvorové začínající svůj tah v oblaku a nebo procházející oblakem jsou oslepení a dostávají 2k6 magického poškození. Útoky na dálku skrze oblak jsou s nevýhodou.  
-- **Ohnivá koule**: \[okamžité, daleko\], vrhneš žhavý uhlík, který po dopadu ohnivě vybouchne v krychli o blízké velikosti. Každý zasažený tvor dostane 4k6 magického poškození a hořlavé předměty se vznítí. 
-- **Ochrana před elementem**: \[soustředění, na dosah\], tvor se stane imunním vůči jednomu elementu *(např.: oheň, elektřina)*.  
-- **Oživení mrtvol**: \[okamžitě, na dosah\], oživíš ostatky s netknutou hlavou na zombie nebo kostlivce *(podle stavu ostatků)*. Nad nemrtvým máš jeden den kontrolu, pokud do konce tohoto času na nemrtvého není znovu seslané toto kouzlo, kontrola se přeruší a nemrtvý zdivočí. *Kostlivec: ÚR: 3, TZ: 13, ŽV: 3k6+3, *zbraň* \+3 k?, může používat zbraně a štíty, bez morálky, unese 10 slotů*. *Zombie: ÚR: 3, TZ: 13, ŽV: 3k6+3, sápání \+3 k6, bez morálky, unese 10 slotů*. 
-- **Plynná forma**: \[8 kol, na sebe\], ty a tvé vybavení se změní v oblak plynu, můžeš prolétnout jakoukoliv skulinou, kterou by se protáhnul obyčejný plyn. V této formě nemůžeš provádět žádné akce a sesílat kouzla. Po skončení kouzla se ty a tvé vybavení zhmotní tam, kde se nachází tvá plynná forma *(pozor, může tě usmrtit\!)*.  
-- **Promluv s předmětem**: \[okamžitě, na dotek\], dotknutý předmět ti mentálně odpoví na tři tvé otázky *(postupně)*, inteligence předmětu je odvozena od vzacnosti primárního materiálu. Vypravěč ti musí pravdivě odpovědět ANO nebo NE. Při seslání více než jednou za odpočinek, považuj neúspěšné seslání za kouzelnou nehodu.  
-- **Přeměna materiálu**: \[okamžitě, na dosah\], změníš materiál předmětu o max velikosti koně na jiný materiál stejné a nebo nižší hodnoty.  
-- **Stvoření elementála**: \[soustředění, blízko\], vyvoláš tvora stvořeného z elementu *(např.: ohnivý, zemní, ledový)*, elementál jedná v tvém kole a musíš obětovat svou akci na jeho povelování *(jinak je nečinný)*. Po skončení kouzla se elementál vypaří. *Elementál: ÚR: 6, TZ: 16, ŽV: 6k6+6, 2x útk \+6 k12*.  
-- **Rozptýlení magie**: \[okamžité, blízko\], jedno kouzlo nebo kouzelný efekt, který vidíš, okamžitě končí.  
-- **Úder blesku**: \[okamžité, daleko\], vystřelíš blesk, který zasáhne všechny tvory v tebou určené přímce, pokud se vedle zasaženého tvora nachází na dosah další tvor, tento další tvor je zasažen také. Každý zasažený tvor dostane 3k6 magického poškození.  
-- **Výroba**: \[8 kol, blízko\], vezmeš kolekci materiálů zhruba o velikosti velkého stromu a přetvoříš jí do hotového produktu *(např.: kamení na most)*, po skončení kouzla se produkt vrátí zpět na původní materiál. Kouzlo nemůže zacílit tvory.  
-- **Zpráva**: \[okamžité, neomezený\], pošleš krátkou mentální zprávu tvorovi kterého znáš a který je na stejné pláni existence.
-- **Zrada**: \[soustředění, blízko\], tvor úrovně 7 a nižší, kterého vidíš, zradí své spojence a útočí na ně po dobu trvání kouzla.  
+1. **Bariéra proti střelám**: \[soustředění, na sebe\], vytvoříš bariéru, která kryje tebe a všechny na dosah od tebe, bariéra se hýbe s tebou. Všechny nemagické projektily jsou neškodně odraženy od bariéry.  
+2. **Identifikace**: \[okamžité, na dosah\], objevíš všechny magické vlastnosti předmětu. Při seslání více než jednou za odpočinek, považuj neúspěšné seslání za kouzelnou nehodu.  
+3. **Iluze**: \[soustředění, daleko\], vytvoříš přesvědčivou viditelnou a slyšitelnou iluzi *(může zaplnit až krychli o blízké velikosti)*. Iluze nezraňuje, ale tvorové, kteří jí uvěří se chovají jako by byla reálná. Tvor, který prozkoumá iluzi musí uspět v moudrosti proti hodu na seslání kouzla iluze, při úspěchu iluzi prohlédne. Dotknutí se iluze také okamžitě odhalí její falešnou náturu.  
+4. **Létání**: \[8 kol, na sebe\], vzneseš se do vzduchu, po dobu trvání můžeš poletovat svým pohybem o blízkou vzdálenost a můžeš se libovolně vznášet.  
+5. **Mluvení s mrtvými**: \[okamžité, na dosah\], mrtvé tělo odpoví na tři tvé otázky *(postupně)*, vypravěč musí pravdivě odpovědět na každou z nich ANO nebo NE. Při seslání více než jednou za odpočinek, považuj neúspěšné seslání za kouzelnou nehodu.  
+6. **Oblak střepů**: \[soustředění, daleko\], krychle o blízké velikosti se zaplní vířícím oblakem střepů, všichni tvorové začínající svůj tah v oblaku a nebo procházející oblakem jsou oslepení a dostávají 2k6 magického poškození. Útoky na dálku skrze oblak jsou s nevýhodou.  
+7. **Ohnivá koule**: \[okamžité, daleko\], vrhneš žhavý uhlík, který po dopadu ohnivě vybouchne v krychli o blízké velikosti. Každý zasažený tvor dostane 4k6 magického poškození a hořlavé předměty se vznítí. 
+8. **Ochrana před elementem**: \[soustředění, na dosah\], tvor se stane imunním vůči jednomu elementu *(např.: oheň, elektřina)*.  
+9. **Oživení mrtvol**: \[okamžitě, na dosah\], oživíš ostatky s netknutou hlavou na zombie nebo kostlivce *(podle stavu ostatků)*. Nad nemrtvým máš jeden den kontrolu, pokud do konce tohoto času na nemrtvého není znovu seslané toto kouzlo, kontrola se přeruší a nemrtvý zdivočí. *Kostlivec: ÚR: 3, TZ: 13, ŽV: 3k6+3, *zbraň* \+3 k?, může používat zbraně a štíty, bez morálky, unese 10 slotů*. *Zombie: ÚR: 3, TZ: 13, ŽV: 3k6+3, sápání \+3 k6, bez morálky, unese 10 slotů*. 
+10. **Plynná forma**: \[8 kol, na sebe\], ty a tvé vybavení se změní v oblak plynu, můžeš prolétnout jakoukoliv skulinou, kterou by se protáhnul obyčejný plyn. V této formě nemůžeš provádět žádné akce a sesílat kouzla. Po skončení kouzla se ty a tvé vybavení zhmotní tam, kde se nachází tvá plynná forma *(pozor, může tě usmrtit\!)*.  
+11. **Promluv s předmětem**: \[okamžitě, na dotek\], dotknutý předmět ti mentálně odpoví na tři tvé otázky *(postupně)*, inteligence předmětu je odvozena od vzacnosti primárního materiálu. Vypravěč ti musí pravdivě odpovědět ANO nebo NE. Při seslání více než jednou za odpočinek, považuj neúspěšné seslání za kouzelnou nehodu.  
+12. **Přeměna materiálu**: \[okamžitě, na dosah\], změníš materiál předmětu o max velikosti koně na jiný materiál stejné a nebo nižší hodnoty.  
+13. **Stvoření elementála**: \[soustředění, blízko\], vyvoláš tvora stvořeného z elementu *(např.: ohnivý, zemní, ledový)*, elementál jedná v tvém kole a musíš obětovat svou akci na jeho povelování *(jinak je nečinný)*. Po skončení kouzla se elementál vypaří. *Elementál: ÚR: 6, TZ: 16, ŽV: 6k6+6, 2x útk \+6 k12*.  
+14. **Rozptýlení magie**: \[okamžité, blízko\], jedno kouzlo nebo kouzelný efekt, který vidíš, okamžitě končí.  
+15. **Úder blesku**: \[okamžité, daleko\], vystřelíš blesk, který zasáhne všechny tvory v tebou určené přímce, pokud se vedle zasaženého tvora nachází na dosah další tvor, tento další tvor je zasažen také. Každý zasažený tvor dostane 3k6 magického poškození.  
+16. **Výroba**: \[8 kol, blízko\], vezmeš kolekci materiálů zhruba o velikosti velkého stromu a přetvoříš jí do hotového produktu *(např.: kamení na most)*, po skončení kouzla se produkt vrátí zpět na původní materiál. Kouzlo nemůže zacílit tvory.  
+17. **Zpráva**: \[okamžité, neomezený\], pošleš krátkou mentální zprávu tvorovi kterého znáš a který je na stejné pláni existence.
+18. **Zrada**: \[soustředění, blízko\], tvor úrovně 7 a nižší, kterého vidíš, zradí své spojence a útočí na ně po dobu trvání kouzla.  
 
 #### **Kněžská kouzla T1**:  
 
@@ -517,7 +519,7 @@ Drobné předměty získané ze zázemí jsou zdarma k nošení.
 - **Trny**: \[*Matka příroda*, 6 kol, na dosah\], trny na cíli dávají k4 zranění útočníkovi, který zasáhne nositele trnů útokem zblízka.
 - **Detekce magie**: \[*Strážce vědění*, soustředění, blízko\], cítíš přítomnost blízké magie, po dvou kolech rozeznáš obecné vlastnosti.
 - **Probuzení vzteku**: \[*Velký plenitel*, 6 kol, na dosah\], \+k4 útok a poškození zblízka, výhody na sílu, musí útočit jinak kouzlo končí.
-- **Tajnovize**: \[*Temná vědma*, soustředění, na sebe\], dokud je aktivní, tak vidíš neviditelné a skryté věci. Nefunguje přes tmu a zdi.
+- **Loutkové divadlo**: \[*Tamná vědma*, soustředění, na dosah\], jeden humanoid úrovně 3 a nižší, kterého se dotkneš, je polapen tvým pohybem. Cíl ve svém tahu napodobuje tvé pohyby. Pokud by bylo napodobení zraňující pro cíl a nebo jeho spojence, můžeš si cíl hodit na OB 15 CHA k odolání.
 
 ##### **Tabulka známých kouzel kněze *(+ex je extra kouzlo od vybraného božstva, nepočítá se do limitu)*:**
 
