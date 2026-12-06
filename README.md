@@ -55,12 +55,12 @@ Verze 0.3.9 - příručka hráče.
     2. Během průzkumu temných stínu *(podzemí)*, běží pevná iniciativa, při prvním spuštění časovače světla začne hráč, který rozsvítil a iniciativa pokračuje po směru hodinových ručiček kolem stolu, hráči si předávají štafetu *(třeba smotaný papír)*.
 14. K úspěšnému **seslání kouzla** je třeba hodit **k20 \+ *bonus*** *(kouzelník INT, kněz MOU, bard CHA)*, obtížnost hodu je ***10 \+ třída kouzla***. Při kritickém neúspěchu u kouzelníka/barda dojde k magické nehodě, u kněze k nahněvaní božstva.
 15. Kouzla je možné **sesílat opakovaně** tak dlouho, dokud nedojde k selhání. **Selhané/vyčerpané kouzlo** se obnoví při řádném odpočinku.
-16. **Kouzelný svitek** je zničen při použití bez ohledu na úspěch, **kouzelná hůlka** *(a nebo žezlo)* je při normálním neúspěchu vybita a během řádného odpočinku se nabije. Při kritickém neúspěchu je hůlka *(a nebo žezlo)* zničena.
-17. Některá kouzla vyžadují **soustředění**, postava se může soustředit jen na jedno kouzlo vyžadující soustředění. Na začátku každého kola a při rozptýlení si musí sesilatel hodit na soustředění *(normální hod na seslání kouzla)*.
-18. **Štěstí** umožňuje hráči přehodit jeden hod jeho kostkou. Každé sezení začíná každý hráč s jedním štěstím, každý může mít jen maximálně jedno aktivní štěstí.
+    1. **Kouzelný svitek** je zničen při použití bez ohledu na úspěch, **kouzelná hůlka** *(a nebo žezlo)* je při normálním neúspěchu vybita a během řádného odpočinku se nabije. Při kritickém neúspěchu je hůlka *(a nebo žezlo)* zničena, nedojde však k kouzelnické nehodě.
+    2. Některá kouzla vyžadují **soustředění**, postava se může soustředit jen na jedno kouzlo vyžadující soustředění. Na začátku každého kola a při rozptýlení si musí sesilatel hodit na soustředění *(normální hod na seslání kouzla)*.
+16. **Štěstí** umožňuje hráči přehodit jeden hod jeho kostkou. Každé sezení začíná každý hráč s jedním štěstím, každý může mít jen maximálně jedno aktivní štěstí.
     1. Smůla: štěstí nelze využít na kritické neúspěchy *(hod 1 na k20)*.
-19. Zkušenosti se získávají dotáhnutím pokladů do civilizace, za každých 100 zl hodnoty pokladu získá skupina 1 zkušenost.
-20. Na další úroveň postavy potřebuješ *(10 * aktuální úroveň)* zkušeností.
+17. Zkušenosti se získávají dotáhnutím pokladů do civilizace, za každých 100 zl hodnoty pokladu získá skupina 1 zkušenost.
+18. Na další úroveň postavy potřebuješ *(10 * aktuální úroveň)* zkušeností.
     1. Zkušenosti se po dosažení nové úrovně vynulují.
     2. Při postupu na novou úroveň získá postava další kostku životů *(hoď a vypočítej nové maximální životy)*. Na úrovních 1, 3, 5, 7, 9: získá postava nový talent *(hoď si dle tabulky povolání)*. Na úrovních 2, 4, 6, 8, 10: získá postava možnost naučit se novou fintu.
 
