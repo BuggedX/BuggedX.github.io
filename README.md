@@ -476,7 +476,7 @@ Drobné předměty získané ze zázemí jsou zdarma k nošení.
 2. **Vypaření**: vypaří se ti k4 náhodných věcí z inventáře *(k20 k určení, které sloty se vypařily, při prázdném slotu hoď znovu)*.  
 3. **Degenerace**: náhodná vlastnost ti padne na **\-5** *(k6 k určení vlastnosti, po odpočinku se vrátí zpět)*.  
 4. **Zkamenění**: k4 tvých končetin zkamení do dalšího odpočinku *(nohy mají přednost, bez ruky nemůžeš sesílat kouzla)*.  
-5. **Posednutí**: tvé tělo se pokusí ovládnout zlomyslná entita z jiné dimenze OB 15 charisma na vypuzení *(na začátku kola)*.  
+5. **Posednutí**: tvé tělo se pokusí ovládnout zlomyslná entita z jiné dimenze OB 15 CHA na vypuzení *(na začátku kola)*.  
 6. **Fázový posun**: na 8 kol, považuj neúspěšné seslání kouzla za další kouzelnou nehodu.
 
 #### **Kouzelnická kouzla T3**:  
@@ -511,9 +511,9 @@ Drobné předměty získané ze zázemí jsou zdarma k nošení.
 1. **Katastrofa**: ty a všichni tvorové v daleké vzdálenosti dostanou 3k8 magického poškození.  
 2. **Daň**: navždy zapomeneš jedno kouzlo a už se jej nemůžeš naučit *(k6: 1-3: T1, 4-5: T2-T3, 6: T4-T5)*.  
 3. **Mutace**: náhodná vlastnost se ti permanentně sníží o **\-1** *(k6 k určení vlastnosti)*, dle padlé vlastnosti se permanentě změní tvůj vzhled *(určí vypravěč)*.  
-4. **Rozklad**: magická nemoc začne pomalu požírat tvé tělo, k8 poškození za odpočinek, neobnovují se ti životy při odpočinku *(k odstranění je třeba seslat kněžské kouzlo "uzdrav chorobu" s OB18 na seslání)*.   
+4. **Rozklad**: magická nemoc začne pomalu požírat tvé tělo, k8 poškození za odpočinek, neobnovují se ti životy při odpočinku *(k odstranění je třeba seslat kněžské kouzlo "uzdrav chorobu" s OB 18 na seslání)*.   
 5. **Návštěvník**: tvá magie přiláká démona, který se pokusí unést tvé tělo a přetvořit ho do své podoby, transformace trvá 4 kola, ve svém tahu můžeš obětovat svou akci k hodu OB 18 CHA na odolání a vypuzení démona. Pokud proběhne transformace, tvá postava je okamžitě mrtvá a stává se strašlivým ztělením démona.
-6. **Konjunkce**: v tvé blízkosti se začně otvírat trhlina do jiné dimenze, za 4 kola se otevře natolik, že umožní průnik z jiné dimenze do tvé dimenze a z trhliny se vynoří něco strašlivého *(k uzavření je třeba kouzlo "Rozptýlení magie" a následně udržet koncentraci na uzavírání OB13 další 3 kola)*.
+6. **Konjunkce**: v tvé blízkosti se začně otvírat trhlina do jiné dimenze, za 4 kola se otevře natolik, že umožní průnik z jiné dimenze do tvé dimenze a z trhliny se vynoří něco strašlivého *(k uzavření je třeba kouzlo "Rozptýlení magie" a následně udržet koncentraci na uzavírání OB 13 další 3 kola)*.
 
 #### **Kněžská kouzla T1**:  
 
