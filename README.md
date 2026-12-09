@@ -1,7 +1,7 @@
 # Temné stíny
 
 *Odlehčená stolní hra na hrdiny*.  
-Verze 0.3.9 - příručka hráče.
+Verze 0.4.0 - příručka hráče.
 
 ## Obsah
 
@@ -561,12 +561,12 @@ Drobné předměty získané ze zázemí jsou zdarma k nošení.
 
 [Zpět na kouzla](#kouzla)
 
-- **Léčba zranění**: \[okamžitě, na dotek\], dotkneš se tvora a ten si okamžitě obnoví životy *(2k6 úr1+, 3k6 úr4+, 4k6 úr7+, 5k6 úr10)*.
-- **Odvrácení nemrtvých**: \[okamžitě, blízko\], pomocí svého svatého symbolu odvrátíš nemrtvé, nemrví tvorové v blízkosti si musí ověřit charisma *(OB je rovná tvému hodu na seslání kouzla)*, jinak utečou. Pokud je nemrtvý rovné a nebo nižší úrovně než jsi ty a selže o více jak 10 bodů, je okamžitě zničen.
-- **Ochrana před nadpřirozeným**: \[soustředění, blízko\], démoni/víly/nemrtví mají proti cíli nevýhody na útok a kouzla, nemůžou cíl posednout. Pokud je kouzlo sesláno na již posednutý cíl, nadpřirozená bytost musí znovu ověřit posednutí.
-- **Svatá zbraň**: \[6 kol, blízko\], požehnáš jedné zbrani, zbraň se stane \+1 magickou *(+1 k útoku a +1 magické zranění)*.
-- **Světlo**: \[30 minut, na dosah\], jeden předmět začne svítit jasným světlem na blízkou vzdálenost.
-- **Štít víry**: \[6 kol, na sebe\], obklopí tě božská energie, po dobu trvání získáš \+2 TZ.
+1. **Léčba zranění**: \[okamžitě, na dotek\], dotkneš se tvora a ten si okamžitě obnoví životy *(2k6 úr1+, 3k6 úr4+, 4k6 úr7+, 5k6 úr10)*.
+2. **Odvrácení nemrtvých**: \[okamžitě, blízko\], pomocí svého svatého symbolu odvrátíš nemrtvé, nemrví tvorové v blízkosti si musí ověřit charisma *(OB je rovná tvému hodu na seslání kouzla)*, jinak utečou. Pokud je nemrtvý rovné a nebo nižší úrovně než jsi ty a selže o více jak 10 bodů, je okamžitě zničen.
+3. **Ochrana před nadpřirozeným**: \[soustředění, blízko\], démoni/víly/nemrtví mají proti cíli nevýhody na útok a kouzla, nemůžou cíl posednout. Pokud je kouzlo sesláno na již posednutý cíl, nadpřirozená bytost musí znovu ověřit posednutí.
+4. **Svatá zbraň**: \[6 kol, blízko\], požehnáš jedné zbrani, zbraň se stane \+1 magickou *(+1 k útoku a +1 magické zranění)*.
+5. **Světlo**: \[30 minut, na dosah\], jeden předmět začne svítit jasným světlem na blízkou vzdálenost.
+6. **Štít víry**: \[6 kol, na sebe\], obklopí tě božská energie, po dobu trvání získáš \+2 TZ.
 
 ##### **Extra kněžská kouzla od božstva T1**:  
 - **Odhodlání**: \[*Svaté světlo*, 6 kol, na dosah\], cíl získá dočasné životy navíc nad normální maximální limit životů *(+k6 úr1+, +k8 úr4+, +k10 úr7+, +k12 úr10)*.
@@ -595,12 +595,12 @@ Drobné předměty získané ze zázemí jsou zdarma k nošení.
 
 [Zpět na kouzla](#kouzla)
 
-- **Očišťující zbraň**: \[6 kol, na dosah\], zbraň které se dotkneš je opletená svatým plamenem, dává \+k6 magického poškození.  
-- **Pohled pravdy**: \[soustředění, blízko\], zaměříš svůj svatý pohled na tvora, který pak nemůže vědomě vyslovit lež.  
-- **Požehnání**: \[okamžité, blízko\], požehnáš jednomu spojenci, ten získá bod štěstí *(přehození hodu, maximum je jedno štěstí).*  
-- **Hluchota a slepota**: \[soustředění, blízko\], jeden tvor je senzoricky deprivován, nevýhody na akce využívající chybějící smysly.  
-- **Věštba**: \[okamžité, na sebe\], zeptej se vypravěče na jednu otázku. Vypravěč odpoví, jestli akce povede k “blahobytu” nebo “bídě”.  
-- **Ztrestání**: \[okamžité, blízko\], sešleš svaté plameny aby potrestali tvora v dosahu, způsobuje k6 magického poškození, jeden další útok proti zasaženému cíli je s výhodou, jelikož je cíl zvýrazněn a rušen plameny. Seslání je s výhodou proti nadpřirozeným.  
+1. **Očišťující zbraň**: \[6 kol, na dosah\], zbraň které se dotkneš je opletená svatým plamenem, dává \+k6 magického poškození.  
+2. **Pohled pravdy**: \[soustředění, blízko\], zaměříš svůj svatý pohled na tvora, který pak nemůže vědomě vyslovit lež.  
+3. **Požehnání**: \[okamžité, blízko\], požehnáš jednomu spojenci, ten získá bod štěstí *(přehození hodu, maximum je jedno štěstí).*  
+4. **Hluchota a slepota**: \[soustředění, blízko\], jeden tvor je senzoricky deprivován, nevýhody na akce využívající chybějící smysly.  
+5. **Věštba**: \[okamžité, na sebe\], zeptej se vypravěče na jednu otázku. Vypravěč odpoví, jestli akce povede k “blahobytu” nebo “bídě”.  
+6. **Ztrestání**: \[okamžité, blízko\], sešleš svaté plameny aby potrestali tvora v dosahu, způsobuje k6 magického poškození, jeden další útok proti zasaženému cíli je s výhodou, jelikož je cíl zvýrazněn a rušen plameny. Seslání je s výhodou proti nadpřirozeným.  
 
 ##### **Extra kněžská kouzla od božstva T2**:  
 
@@ -615,12 +615,12 @@ Drobné předměty získané ze zázemí jsou zdarma k nošení.
 
 [Zpět na kouzla](#kouzla)
 
-- **Hromadné léčení**: \[okamžité, blízko\], všichni spojenci v blízké vzdálenosti si obnoví 2k6 životů.  
-- **Příkaz**: \[soustředění, blízko\], vyslovíš jednoslovný příkaz, *(např.: stůj\! lehni\! zabij\!)*, cíl poslouchá tvůj příkaz dokud se soustředíš, pokud by byl příkaz škodlivý, má cíl možnost na záchranu přes charisma proti poslednímu hodu na seslání tohoto kouzla, při úspěchu kouzlo končí.  
-- **Sejmi kletbu**: \[okamžitě, na dosah\], sejmeš z tvora jednu kletbu a umožníš mu zbavit se prokletého předmětu.  
-- **Uložit k odpočinku**: \[okamžité, na dosah\], pošleš nemrtvého tvora úrovně 7 a nižší do posmrtného života, nemrtvý je okamžitě zničen.  
-- **Uzdrav chorobu**: \[okamžitě, na dosah\], uzdravíš jednu obyčejnou a nebo magickou chorobu postihující dotknutého tvora.  
-- **Zapovězení bezbožného**: \[okamžité, blízko\], pomocí svého svatého symbolu odvrátíš nadpřirozené bytosti *(démoni/víly/nemrtví)*, zasažení tvorové si musí hodit na charisma vs hod na seslání tohoto kouzla, při neúspěchu prchají na 5 kol, při neúspěchu o 10 a více bodů jsou nadpřirozené bytosti zničeny.  
+1. **Hromadné léčení**: \[okamžité, blízko\], všichni spojenci v blízké vzdálenosti si obnoví 2k6 životů.  
+2. **Příkaz**: \[soustředění, blízko\], vyslovíš jednoslovný příkaz, *(např.: stůj\! lehni\! zabij\!)*, cíl poslouchá tvůj příkaz dokud se soustředíš, pokud by byl příkaz škodlivý, má cíl možnost na záchranu přes charisma proti poslednímu hodu na seslání tohoto kouzla, při úspěchu kouzlo končí.  
+3. **Sejmi kletbu**: \[okamžitě, na dosah\], sejmeš z tvora jednu kletbu a umožníš mu zbavit se prokletého předmětu.  
+4. **Uložit k odpočinku**: \[okamžité, na dosah\], pošleš nemrtvého tvora úrovně 7 a nižší do posmrtného života, nemrtvý je okamžitě zničen.  
+5. **Uzdrav chorobu**: \[okamžitě, na dosah\], uzdravíš jednu obyčejnou a nebo magickou chorobu postihující dotknutého tvora.  
+6. **Zapovězení bezbožného**: \[okamžité, blízko\], pomocí svého svatého symbolu odvrátíš nadpřirozené bytosti *(démoni/víly/nemrtví)*, zasažení tvorové si musí hodit na charisma vs hod na seslání tohoto kouzla, při neúspěchu prchají na 5 kol, při neúspěchu o 10 a více bodů jsou nadpřirozené bytosti zničeny.  
 
 ##### **Extra kněžská kouzla od božstva T3**:  
 
@@ -630,6 +630,46 @@ Drobné předměty získané ze zázemí jsou zdarma k nošení.
 - **Rozptýlení magie**: \[*Strážce vědění*, okamžité, blízko\], jedno kouzlo nebo kouzelný efekt, který vidíš, okamžitě končí.  
 - **Vysátí života**: \[*Velký plenitel*, okamžité, na dosah\], živému cíli způsobíš k12 magického poškození a vylečíš se za počet životů, který je rovný způsobenému poškození.   
 - **Našeptat**: \[*Temná vědma*, okamžité, na dosah\], cíli zašeptáš do ucha a vložíš mu do hlavy krátkou falešnou vzpomínku *(popiš)*. Cíl od teď věří vzpomínce a jedná, jako by byla skutečná. Při selhání kouzla vloží vypravěč jednu falešnou vzpomínku do tvé mysli.  
+
+#### **Kněžská kouzla T4**:  
+
+[Zpět na kouzla](#kouzla)
+
+1. **Posvátné řetězy**:
+2. **Spojení**:
+3. **Solný sloup**:
+4. **Regenerace**:
+5. **Vysvěcení**:
+6. **Stvoř obživu**:
+
+##### **Extra kněžská kouzla od božstva T4**:  
+
+- **Svatozáře**:
+- **Pojistka**:
+- **Hněv bouře**:
+- **Odčerpání magie**:
+- **Slabost**:
+- **Závoj temnoty**:
+
+#### **Kněžská kouzla T5**:  
+
+[Zpět na kouzla](#kouzla)
+
+1. **Odplata**:
+2. **Povolej služebníka**:
+3. **Boží soud**:
+4. **Proroctví**:
+5. **Vzkříšení**:
+6. **Poslání**:
+
+##### **Extra kněžská kouzla od božstva T5**:  
+
+- **Ochrana před smrtí**:
+- **Mistrovské dílo**:
+- **Přeměna**:
+- **Sférický přesun**:
+- **Divoký hon**:
+- **Posednutí**:
 
 ## Finty
 
