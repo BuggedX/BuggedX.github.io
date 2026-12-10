@@ -522,7 +522,7 @@ Drobné předměty získané ze zázemí jsou zdarma k nošení.
 14. **Silová zeď**:
 15. **Stáze**:
 16. **Telekinéze**:
-17. **Věštění**:
+17. **Věštba**:
 18. **Zmatek**:
 
 ##### **Kouzelnické nehody k6 T4-T5:**
@@ -598,8 +598,8 @@ Drobné předměty získané ze zázemí jsou zdarma k nošení.
 1. **Očišťující zbraň**: \[6 kol, na dosah\], zbraň které se dotkneš je opletená svatým plamenem, dává \+k6 magického poškození.  
 2. **Pohled pravdy**: \[soustředění, blízko\], zaměříš svůj svatý pohled na tvora, který pak nemůže vědomě vyslovit lež.  
 3. **Požehnání**: \[okamžité, blízko\], požehnáš jednomu spojenci, ten získá bod štěstí *(přehození hodu, maximum je jedno štěstí).*  
-4. **Hluchota a slepota**: \[soustředění, blízko\], jeden tvor je senzoricky deprivován, nevýhody na akce využívající chybějící smysly.  
-5. **Věštba**: \[okamžité, na sebe\], zeptej se vypravěče na jednu otázku. Vypravěč odpoví, jestli akce povede k “blahobytu” nebo “bídě”.  
+4. **Předpověď**: \[okamžité, na sebe\], zeptej se vypravěče na jednu otázku. Vypravěč odpoví, jestli akce povede k “blahobytu” nebo “bídě”.  
+5. **Hluchota a slepota**: \[soustředění, blízko\], jeden tvor je senzoricky deprivován, nevýhody na akce využívající chybějící smysly.   
 6. **Ztrestání**: \[okamžité, blízko\], sešleš svaté plameny aby potrestali tvora v dosahu, způsobuje k6 magického poškození, jeden další útok proti zasaženému cíli je s výhodou, jelikož je cíl zvýrazněn a rušen plameny. Seslání je s výhodou proti nadpřirozeným.  
 
 ##### **Extra kněžská kouzla od božstva T2**:  
@@ -628,7 +628,7 @@ Drobné předměty získané ze zázemí jsou zdarma k nošení.
 - **Najdi předmět**: \[*Inženýrka stvoření*, soustředění, daleko\], svatá energie ti ukáže směr k hledanému předmětu, předmět může být obecné povahy *(např: schody, meč)* a nebo specifické povahy, k hledání specifického předmětu však musíš vědět jak vypadá.  
 - **Forma šelmy**: \[*Matka příroda*, 6 kol, na sebe\], se svým vybavením se proměníš na velkou magickou šelmu. Když padnou ŽV šelmy na 0, proměníš se zpět. *Šelma: ÚR: 4, TZ: 14, ŽV: 4k6+4, pohyb: 2x blízká, útk: \+4 k6 magické poškození, výhody na útok pokud je na dosah od nepřítele tvůj spojenec, nemůžeš kouzlit*.   
 - **Rozptýlení magie**: \[*Strážce vědění*, okamžité, blízko\], jedno kouzlo nebo kouzelný efekt, který vidíš, okamžitě končí.  
-- **Vysátí života**: \[*Velký plenitel*, okamžité, na dosah\], živému cíli způsobíš k12 magického poškození a vylečíš se za počet životů, který je rovný způsobenému poškození.   
+- **Vysátí života**: \[*Velký plenitel*, okamžité, na dosah\], živému cíli způsobíš 2k6 magického poškození a vylečíš se za počet životů, který je rovný způsobenému poškození.   
 - **Našeptat**: \[*Temná vědma*, okamžité, na dosah\], cíli zašeptáš do ucha a vložíš mu do hlavy krátkou falešnou vzpomínku *(popiš)*. Cíl od teď věří vzpomínce a jedná, jako by byla skutečná. Při selhání kouzla vloží vypravěč jednu falešnou vzpomínku do tvé mysli.  
 
 #### **Kněžská kouzla T4**:  
