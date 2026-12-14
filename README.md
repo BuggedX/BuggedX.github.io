@@ -1,7 +1,7 @@
 # Temné stíny
 
 *Odlehčená stolní hra na hrdiny*.  
-Verze 0.4.0 - příručka hráče.
+Verze 0.4.1 - příručka hráče.
 
 ## Obsah
 
@@ -101,7 +101,7 @@ Verze 0.4.0 - příručka hráče.
 9. Hoď si na **zlaťáky** *(2k6 \* 5 zlatých)* a zjisti **nosnost** své postavy *(10+síla slotů, u válečníka ještě \+odolnost)*.  
 10. Kup si **vybavení** *(viz [vybavení](#vybavení))* a vypočítej svou **třídu zbroje** TZ *(TZ 10+obratnost a nebo nasazená zbroj+obratnost).*
 11. Vyber si **kouzla**, pokud je má tvé povolání.
-    1. Kněz: vyber si dvě standardní kněžské inkantace *([kouzla]((#kněžská-kouzla-t1)))* a zaznač si jednu extra inkantaci *([kouzlo](#extra-kněžská-kouzla-od-božstva-t1))* od tvého božstva.  
+    1. Kněz: vyber si dvě standardní [kněžské kouzla T1](#kněžská-kouzla-t1) a zaznač si jedno [extra kouzlo T1](#extra-kněžská-kouzla-od-božstva-t1) od tvého božstva.  
     2. Kouzelník: vyber si tři [kouzelnická kouzla třídy T1](#kouzelnická-kouzla-t1), které máš vyzkoumané a zapsané ve svém grimoáru.  
 12. Popiš svůj vzhled, zaznač svůj znak a jméno.
 
@@ -110,7 +110,7 @@ Verze 0.4.0 - příručka hráče.
 [Zpět na tvorbu postavy](#tvorba-postavy)
 
 #### 1. **Válečník**  
-- **Mistrovství se zbraní:** vyber si zbraň a přičti 1+½ tvé úrovně k hodům na útok a zranění při používání této zbraně *(zaokrouhleno dolů)*.  
+- **Mistrovství se zbraní:** vyber si typ zbraně, při používání této zbraně si přičti ***+2*** k hodům na útok a zranění *(zvedne se na +3 na úr4+, +4 úr7+, +5 úr10+)*.  
 - **Kuráž:** máš výhodu na hody na sílu a obratnost u manévrů, překonání protivníka *(např.: odstrčení, odzbrojení)* a uhnutí nebezpečí *(např.: výbuch)*.
 - **Nosič:** odolnost ti přidává navíc inventářové pole.
 - **Životy:** k10 za každou úroveň.
@@ -119,7 +119,7 @@ Verze 0.4.0 - příručka hráče.
 
 #### 2. **Hraničář**  
 - **Bylinkářství:** hoď na inteligenci k připravení a okamžitému použití bylinného přípravku, neúspěšné pokusy vyžadují odpočinek před dalším pokusem *(každý přípravek se vyčerpává zvlášť)*.
-- **Bylinné přípravky:** mast *\[vyléčí 1 život, OB11\]*, budič *\[pouze na sebe, výhoda na útoky na 4 kola, OB12\]*, nátěr *\[výhoda k zranění proti určitému typu nepřítele na 4 kola, OB13\]*, protijed *\[vyléčí jednu otravu, OB14\]*, hojivé léčivo *\[jako lektvar léčení (k6 žv úr1+, 2k8 úr4+, 3k10 úr7+, 4k12 úr10), OB15\]*.
+- **Bylinné přípravky:** ***mast*** *\[vyléčí 1 život, OB11\]*, ***budič*** *\[pouze na sebe, výhoda na útoky na 4 kola, OB12\]*, ***nátěr*** *\[výhoda k zranění proti určitému typu nepřítele na 4 kola, OB13\]*, ***protijed*** *\[vyléčí jednu otravu, OB14\]*, ***hojivé léčivo*** *\[jako lektvar léčení (k6 žv úr1+, 2k8 úr4+, 3k10 úr7+, 4k12 úr10), OB15\]*.
 - **Zálesák:** výhoda na hody na navigaci, stopování, přežití v divočině, divoká zvířata a plížení.
 - **Životy:** k8 za každou úroveň.
 - **Vybavení:** lehké/střední zbroje, hraničářské zbraně.
@@ -191,7 +191,7 @@ Verze 0.4.0 - příručka hráče.
 - **Mohutný**: \+1 k hodům na útok a zranění zblízka a \+1 inventářový slot.
 
 #### 6. **Půlčík**  
-*±100 let, ±90cm, ±20kg. Drobní chlupatí lidičkové, kteří mají odolný zažívají trakt.*
+*±100 let, ±90cm, ±20kg. Drobní chlupatí lidičkové, kteří mají odolný zažívací trakt.*
 - **Kradmý**: jednou za den se můžeš okamžitě skrýt, bez hodu, i kdyby to jinak normálně nebylo možné.  
 - **Drobný**: vejdeš se na těsná místa, ⅙ že jsi převlečený a domestikovaný goblin.
 
@@ -289,7 +289,7 @@ Drobné předměty získané ze zázemí jsou zdarma k nošení.
 #### **Zbraně**:
 *\[zbraň, cena, dosah, kostka poškození, vlastnosti\], seřazeno podle ceny. Zabírá jeden a nebo více inventářových slotů.*
 
-1. **Mušketa**: 20 zl, k12, daleko, \[2R, PN, Dev, Neb\].
+1. **Mušketa**: 15 zl, k12, daleko, \[2R, PN, Dev, Neb, 2 sloty\].
 2. **Pistole**: 12 zl, k8, blízko, \[PN, Dev, Neb]\.
 3. **Obouručák**: 12 zl, na dosah, k12, \[2R, 2 sloty\].  
 4. **Katana**: 12 zl, na dosah, k8, \[2R, F\].  
@@ -311,7 +311,7 @@ Drobné předměty získané ze zázemí jsou zdarma k nošení.
 20. **Pěsti/kopy**: 0 zl, na dosah, k3, \[T, 0 slotů\].
 
 **2R:** obouruční, **V:** verzatilní *(jednoruční/obouruční)*, **F:** finesa *(můžeš dělat útoky přes obratnost)*, **Vrh:** vrhací *(na dálku přes sílu nebo obratnost)*, **N:** nabíjecí *(nabití zabere celý pohyb)*, **T:** tupá *(při snížení protivníka na 0žv, může poslat protivníka do bezvědomí)*.
-**PN:** pomalé nabíjení *(nabití zabere celou akci)*, **Dev:** devastující *(při kritickém zásahu se počet kostek poškození trojnásobí)*, **Neb:** nebezpečná *(při kritickém neúspěchu zbraň vybuchne a zraní držitele svou kostkou poškození, zbraň je tímto rozbita)*.
+**PN:** pomalé nabíjení *(nabití zabere celou akci)*, **Dev:** devastující *(při kritickém zásahu se počet kostek poškození ztrojnásobí)*, **Neb:** nebezpečná *(při kritickém neúspěchu zbraň vybuchne a zraní držitele svou kostkou poškození, zbraň je tímto rozbita)*.
 
 #### **Zdatnost dle povolání**:
 1. **Válečník**: všechny zbraně, zbroje a štíty.  
@@ -412,7 +412,7 @@ Drobné předměty získané ze zázemí jsou zdarma k nošení.
 6. **Magická střela**: \[okamžité, daleko\], vystřelíš zářící střelu magické energie, cíl dostane k8 magického poškození.  
 7. **Mágova zbroj**: \[8 kol, na sebe\], průhledná vrstva energie chrání tvé tělo, tvá TZ je 14 (18 při kritickém úspěchu).  
 8. **Nemrtvost**: \[soustředění, na dosah\], ostatky povstanou jako umrlec: *ÚR: 0, TZ: 10, ŽV: k3, útk \+0 k4*, pak se rozpadnou na prach.  
-9. **Očarování osoby**: \[8 dní, blízko\], jeden blízký humanoid úrovně 3 a nižší, k tobě bude přátelský po 8 dní nebo dokud mu ty a nebo tví spojenci neublíží. Po skončení si je cíl vědom toho, že byl očarován.  
+9. **Očarování osoby**: \[8 dní, blízko\], jeden blízký humanoid úrovně 3 a nižší, k tobě bude přátelský po 8 dní nebo dokud neublížíš ty a nebo tví spojenci. Po skončení si je cíl vědom toho, že byl očarován.  
 10. **Odhalit**: \[okamžité, blízko\], ukončíš všechny efekty neviditelnosti v tvé blízkosti, uvědomíš si přítomnost a lokaci skrývajících se tvorů.
 11. **Pomalý pád**: \[okamžité *(reakce na pád)*, na sebe\], rychlost tvého pádu se okamžitě zpomalí, dokud bezpečně nepřistaneš.  
 12. **Poplach**: \[8 hodin, na dosah\], dotkni se předmětu a po dobu trvání budeš vědět, pokud se k němu přiblíží na dosah jiní než vybraní tvorové.  
@@ -574,7 +574,7 @@ Drobné předměty získané ze zázemí jsou zdarma k nošení.
 - **Trny**: \[*Matka příroda*, 6 kol, na dosah\], trny na cíli dávají k4 zranění útočníkovi, který zasáhne nositele trnů útokem zblízka.
 - **Detekce magie**: \[*Strážce vědění*, soustředění, blízko\], cítíš přítomnost blízké magie, po dvou kolech rozeznáš obecné vlastnosti.
 - **Probuzení vzteku**: \[*Velký plenitel*, 6 kol, na dosah\], \+k4 útok a poškození zblízka, výhody na sílu, musí útočit jinak kouzlo končí.
-- **Loutkové divadlo**: \[*Tamná vědma*, soustředění, na dosah\], tělo jednoho humanoida úrovně 3 a nižší, kterého se dotkneš, je pod tvou kontrolou. Cíl ve svém tahu napodobuje tvé pohyby. Pokud by bylo napodobení zraňující pro cíl a nebo jeho spojence, můžeš si cíl hodit na OB 15 CHA k odolání.
+- **Loutkové divadlo**: \[*Temná vědma*, soustředění, na dosah\], tělo jednoho humanoida úrovně 3 a nižší, je pod tvou kontrolou. Tělo cíle se hýbe dle tvých přání v tahu cíle, může se pokusit odolat OB 15 CHA.
 
 ##### **Tabulka známých kouzel kněze *(+ex je extra kouzlo od vybraného božstva, nepočítá se do limitu)*:**
 
@@ -829,7 +829,7 @@ Volnočasové aktivity trvají jeden oddech *(týden volného času)* v civiliza
   * Všichni si hodí na novou iniciativu (k20+OBR), ten s nevyšší hodnotou začíná a následně se jede podle hodinových ručiček kolem stolu.
   * Překvapená strana má nevýhodu na iniciativu a přepadávající má výhody na iniciativu.
  
-### Potulné monstra
+### Potulná monstra
 - Vypravěč po vstupu do temných stínů začne časovač náhodného setkání s potulným monstrem.
 - Časovač má standardně 6 segmentů *(může mít 8 pro klidný průzkum a nebo 4 pro nebezpečný průzkum)*.
   * Na začátku každého svého průzkumného kola si vypravěč tajně hodí **k6**: **1-3**: nic, **4-5**: +1 k časovači, **6**: +2 k časovači.
