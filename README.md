@@ -1,7 +1,7 @@
 # Temné stíny
 
 *Odlehčená stolní hra na hrdiny*.  
-Verze 0.4.1 - příručka hráče.
+Verze 0.4.2 - příručka hráče.
 
 ## Obsah
 
@@ -113,7 +113,7 @@ Verze 0.4.1 - příručka hráče.
 - **Mistrovství se zbraní:** vyber si typ zbraně, při používání této zbraně si přičti ***+2*** k hodům na útok a zranění *(zvedne se na +3 na úr4+, +4 úr7+, +5 úr10+)*.  
 - **Kuráž:** máš výhodu na hody na sílu a obratnost u manévrů, překonání protivníka *(např.: odstrčení, odzbrojení)* a uhnutí nebezpečí *(např.: výbuch)*.
 - **Nosič:** odolnost ti přidává navíc inventářové pole.
-- **Životy:** k10 za každou úroveň.
+- **Životy:** ***10*** + odolnost, +k10 za každou další úroveň.
 - **Vybavení:** všechny obyčejné zbraně, zbroje a štíty.
 - **Talent(k10):** **1-3**: *\[+1 k síle, obratnosti a nebo odolnosti\]*, **4-5**: *\[+1 k TZ při nošení zbroje\]*, **6**: *\[při umírání se zvedneš s 1 ŽV, jednou za odpočinek\]*, **7**: *\[+3 inventářové sloty\]*, **8**: *\[odražení jednoho útoku, jednou za odpočinek\]* **9**: *\[další mistrovství se zbraní\]*, **10**: *\[jedna mistrovská zbraň se stane smrtící, krituje při 19-20 na kostce (přehoď duplikát, pokud nemáš volnou mistrovskou zbraň)\]*.
 
@@ -121,7 +121,7 @@ Verze 0.4.1 - příručka hráče.
 - **Bylinkářství:** hoď na inteligenci k připravení a okamžitému použití bylinného přípravku, neúspěšné pokusy vyžadují odpočinek před dalším pokusem *(každý přípravek se vyčerpává zvlášť)*.
 - **Bylinné přípravky:** ***mast*** *\[vyléčí 1 život, OB11\]*, ***budič*** *\[pouze na sebe, výhoda na útoky na 4 kola, OB12\]*, ***nátěr*** *\[výhoda k zranění proti určitému typu nepřítele na 4 kola, OB13\]*, ***protijed*** *\[vyléčí jednu otravu, OB14\]*, ***hojivé léčivo*** *\[jako lektvar léčení (k6 žv úr1+, 2k8 úr4+, 3k10 úr7+, 4k12 úr10), OB15\]*.
 - **Zálesák:** výhoda na hody na navigaci, stopování, přežití v divočině, divoká zvířata a plížení.
-- **Životy:** k8 za každou úroveň.
+- **Životy:** ***8*** + odolnost, +k8 za každou další úroveň.
 - **Vybavení:** lehké/střední zbroje, hraničářské zbraně.
 - **Talent(k8):** **1-2**: *\[+1 k síle a nebo obratnosti\],* **3-4**: *\[+1 k moudrosti a nebo inteligenci\]*, **5-6**: *\[+1 k útoku a zranění zblízka a nebo na dálku\]*, **7**: *\[získáš výhodu na vytvoření jednoho typu bylinného přípravku\],* **8**: *\[vyber si zbraň, budeš s ní způsobovat zranění k12\]*.
 
@@ -130,7 +130,7 @@ Verze 0.4.1 - příručka hráče.
 - **Jazyk navíc:** vyber si 1 vzácný jazyk.  
 - **Inkantace:** znáš 2 kněžská kouzla T1, seslání přes moudrost, při hodu 1 uražení božstva *(hřích)*.
 - **Božský dar:** dle božstva dostáváš navíc extra kouzlo.  
-- **Životy:** k6 za každou úroveň.  
+- **Životy:** ***6*** + odolnost, +k6 za každou další úroveň.  
 - **Vybavení:** všechny zbroje a štíty, kněžské zbraně.  
 - **Talent(k6):** **1-2**: *\[+1 k síle, odolnosti a nebo moudrosti\]*, **3**: *\[+1 k hodům na útok\]*, **4**: *\[+1 k sesílání kouzel\],* **5**: *\[výhoda na kouzlo, které znáš\]*. **6**: *\[při použití štěstí, přidej \+k6 (přehoď duplikát)\].*
 
@@ -138,7 +138,7 @@ Verze 0.4.1 - příručka hráče.
 - **Jazyky navíc:** vyber si 1 obecný a 1 vzácný jazyk.
 - **Kouzlení:** máš vyzkoumaná 3 kouzelnická kouzla třídy T1, sesílání přes inteligenci, při hodu 1 dojde k nehodě.
 - **Grimoár:** můžeš opsat kouzelný svitek kouzelnického kouzla do svého grimoáru, inteligence OB 15, při úspěchu se permanentně naučíš toto kouzlo nad rámec limitu, svitek je při pokusu vždy zničen *(grimoár je zdarma k nošení)*.
-- **Životy:** k4 za každou úroveň.
+- **Životy:** ***4*** + odolnost, +k4 za každou další úroveň.
 - **Vybavení:** pouze pistole, dýky a hole.
 - **Talent(k4):** **1**: *\[+1 k inteligenci, pokud jsi na max, tak dostaneš \+1 k seslání kouzla\]*,  **2**: *\[vyber si navíc jedno další kouzlo z třídy, kterou standardně znáš\]*, **3**: *\[výhoda na seslání jednoho známého kouzla\]*, **4**: *\[získáš kouzelnou hůlku libovolného kouzla, které máš vyzkoumané\]*.
 
@@ -149,7 +149,7 @@ Verze 0.4.1 - příručka hráče.
 - **Muzikant**: máš hudební nástroj *(zdarma k nošení)*. 
 - **Bardský um:** výhody při hodech na řečnění, umění, hudbu, svádění, znalostech a diplomacii.
 - **Jazyky navíc:** vyber si 3 obecné a 1 vzácný jazyk.
-- **Životy:** k6 za každou úroveň.
+- **Životy:** ***6*** + odolnost, +k6 za každou další úroveň.
 - **Vybavení:** lehké a střední zbroje, bardské zbraně.
 - **Talent(k6):** **1-2**: *\[+1 k libovolné vlastnosti\]*, **3**: *\[+1 k útokům a nebo \+1 k seslání kouzel\]*, **4**: *\[inspirace a nebo výsměch je OB9\]*, **5**: *\[+1 k maximu družiníků\]*, **6**: *\[změň kritický neúspěch na kritický úspěch, jednou za odpočinek\]*.
 
@@ -157,7 +157,7 @@ Verze 0.4.1 - příručka hráče.
 - **Zákeřný útok:** tvé útoky na které máš výhodu *(např.: jsi skrytý a cíl o tobě neví)*, způsobují extra poškození, přidej kostky poškození zbraně navíc *(+1kX úr1+, +2kX úr4+, +3kX úr7+, +4kX úr10)*.    
 - **Zlodějské nástroje:** umíš používat a máš u sebe vždy zlodějské náčiní *(zdarma k nošení)*.
 - **Zlodějina:** máš výhody na hody na lezení, skrývání, plížení, převleky, vybírání kapes, odposlech, otevírání zámků, hledání a zneškodňování pastí.
-- **Životy:** k6 za každou úroveň.
+- **Životy:** ***6*** + odolnost, +k6 za každou další úroveň.
 - **Vybavení:** lehké zbroje a zlodějské zbraně.
 - **Talent(k6):** **1-2**: *\[+1 k síle, obratnosti nebo charisma\]*, **3**: *\[+1 k útokům\]*, **4**: *\[zákeřný útok má \+kostku navíc\]* **5**: *\[vyhneš se útoku a nebo prozrazení, jednou za odpočinek\]*, **6**: *\[výhody na iniciativu (přehoď duplikát)\]*.
 
@@ -664,7 +664,7 @@ Drobné předměty získané ze zázemí jsou zdarma k nošení.
 
 ##### **Extra kněžská kouzla od božstva T5**:  
 
-- **Ochrana před smrtí**:
+- **Rozbřesk**:
 - **Mistrovské dílo**:
 - **Přeměna**:
 - **Sférický přesun**:
