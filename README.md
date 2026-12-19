@@ -1,7 +1,7 @@
 # Temné stíny
 
 *Odlehčená stolní hra na hrdiny*.  
-Verze 0.4.2 - příručka hráče.
+Verze 0.4.3 - příručka hráče.
 
 ## Obsah
 
@@ -46,21 +46,24 @@ Verze 0.4.2 - příručka hráče.
 9. **Kritický úspěch** je když na kostce *k20* padne čistých **20** *(před přičtením bonusu)*, u útoku a kouzel se zdvojnásobí počet kostek zranění *(nebo jiný numerický efekt)*. 
    1. Při kritickém neúspěchu *(výsledek **1** na k20)* akce selže s extra konsekvencemi.
 10. Při **útoku** se nejdřív hází na **trefu** *(k20\+bonus)*, pokud je výsledné číslo stejné a nebo větší jak obrana *(třída zbroje, TZ)* protivníka, útok **zraňuje** životy cíle, kostkou zbraně *(k4, k6, k8, k10, k12)*.
-11. **Smrt a umírání**, při 0 životech upadá postava do bezvědomí a začne umírat. Vypravěč hodí *k4\+odolnost*, tolik kol zbývá postavě do smrti. Postava si každé kolo hodí čistě *k20*, při kritickém úspěchu se probouzí s jedním životem, jinak umírá dál.
+11. **Obnova a léčení**, po úspěšném dokončení táboření *(v divočině a podzemí)* si postavy obnoví vyčerpané schopnosti a počet životů rovný hodu kostkou jejich povolání *(**k4**: kouzelník, **k6**: bard, zloděj, kněz, **k8**: hraničář, válečník)*.
+    1. Při řádném oddechu v civilizaci si postavy obnoví všechny životy a vyčerpané schopnosti.
+12. **Smrt a umírání**, při 0 životech upadá postava do bezvědomí a začne umírat. Vypravěč hodí *k4\+odolnost*, tolik kol zbývá postavě do smrti. Postava si každé kolo hodí čistě *k20*, při kritickém úspěchu se probouzí s jedním životem, jinak umírá dál.
     1. Spojenci na dosah se mohou pokusit o **stabilizaci**: *(k20\+inteligence)*, OB 15, při úspěchu zůstává postava v bezvědomí a na 0 životech, ale už neumírá. Při vyléčení alespoň jednoho životu se postava probouzí.
     2. Pokaždé když postava začne umírat *(0 životů)*, získá jednu jizvu, **jizva** zabírá jedno inventářové pole *(absolvuj léčebný pobyt v civilizaci k odstranění jizvy)*.
-12. V temných stínech *(podzemí)* je potřeba mít **rozsvícené světlo**: pochodeň, lucerna a nebo kouzelné světlo vydrží **30 minut** **reálného času**. Temnota je smrtící *(nevýhody na všechno, monstra výhody)*.
-13. **Iniciativa**, při začátku souboje si každý hodí *k20\+obratnost*, ten s nejvyšší hodnotou začíná a po něm následuje hráč pro jeho levici *(po směru hodin kolem stolu)*.
+13. V temných stínech *(podzemí)* je potřeba mít **rozsvícené světlo**: pochodeň, lucerna a nebo kouzelné světlo vydrží **30 minut** **reálného času**. Temnota je smrtící *(nevýhody na všechno, monstra výhody)*.
+14. **Iniciativa**, při začátku souboje si každý hodí *k20\+obratnost*, ten s nejvyšší hodnotou začíná a po něm následuje hráč pro jeho levici *(po směru hodin kolem stolu)*.
     1. Při přepadení si překvapený hází na iniciativu s nevýhodou a útočník s výhodou.
     2. Během průzkumu temných stínu *(podzemí)*, běží pevná iniciativa, při prvním spuštění časovače světla začne hráč, který rozsvítil a iniciativa pokračuje po směru hodinových ručiček kolem stolu, hráči si předávají štafetu *(třeba smotaný papír)*.
-14. K úspěšnému **seslání kouzla** je třeba hodit **k20 \+ *bonus*** *(kouzelník INT, kněz MOU, bard CHA)*, obtížnost hodu je ***10 \+ třída kouzla***. Při kritickém neúspěchu u kouzelníka/barda dojde k magické nehodě, u kněze k nahněvaní božstva.
-15. Kouzla je možné **sesílat opakovaně** tak dlouho, dokud nedojde k selhání. **Selhané/vyčerpané kouzlo** se obnoví při řádném odpočinku.
+15. K úspěšnému **seslání kouzla** je třeba hodit **k20 \+ *bonus*** *(kouzelník INT, kněz MOU, bard CHA)*, obtížnost hodu je ***10 \+ třída kouzla***. Při kritickém neúspěchu u kouzelníka/barda dojde k magické nehodě, u kněze k nahněvaní božstva.
+16. Kouzla je možné **sesílat opakovaně** tak dlouho, dokud nedojde k selhání. **Selhané/vyčerpané kouzlo** se obnoví při řádném odpočinku.
     1. **Kouzelný svitek** je zničen při použití bez ohledu na úspěch, **kouzelná hůlka** *(a nebo žezlo)* je při normálním neúspěchu vybita a během řádného odpočinku se nabije. Při kritickém neúspěchu je hůlka *(a nebo žezlo)* zničena, nedojde však k kouzelnické nehodě.
     2. Některá kouzla vyžadují **soustředění**, postava se může soustředit jen na jedno kouzlo vyžadující soustředění. Na začátku každého kola a při rozptýlení si musí sesilatel hodit na soustředění *(normální hod na seslání kouzla)*. Neúspěch na soustředění nevyčerpá kouzlo.
-16. **Štěstí** umožňuje hráči přehodit jeden hod jeho kostkou. Každé sezení začíná každý hráč s jedním štěstím, každý může mít jen maximálně jedno aktivní štěstí.
+17. **Štěstí** umožňuje hráči přehodit jeden hod jeho kostkou. Každé sezení začíná každý hráč s jedním štěstím, každý může mít jen maximálně jedno aktivní štěstí.
     1. Smůla: štěstí nelze využít na kritické neúspěchy *(hod 1 na k20)*.
-17. Zkušenosti se získávají dotáhnutím pokladů do civilizace, za každých 100 zl hodnoty pokladu získá skupina 1 zkušenost.
-18. Na další úroveň postavy potřebuješ *(10 * aktuální úroveň)* zkušeností.
+18. Zkušenosti se získávají dotáhnutím pokladů do civilizace, za každých 100 zl hodnoty pokladu získá skupina 1 zkušenost.
+    1. Skupina také získá zkušenosti za zlato a nebo odměny, které získají od zadavatele jako odměnu za splněný úkol.
+19. Na další úroveň postavy potřebuješ *(10 * aktuální úroveň)* zkušeností.
     1. Zkušenosti se po dosažení nové úrovně vynulují.
     2. Při postupu na novou úroveň získá postava další kostku životů *(hoď a vypočítej nové maximální životy)*. Na úrovních 1, 3, 5, 7, 9: získá postava nový talent *(hoď si dle tabulky povolání)*. Na úrovních 2, 4, 6, 8, 10: získá postava možnost naučit se novou fintu.
 
@@ -88,7 +91,7 @@ Verze 0.4.2 - příručka hráče.
 
 0. Připrav si **deník postavy** *([vzor deníku postavy](#vzor-deníku-postavy))*.
 1. Vyber si **povolání** *(viz [povolání](#povolání))* a zaznač si schopnosti tvého povolání.  
-   1. Kněz: vyber si božstvo a přesvědčení *(viz [Božstva a přesvědčení](#božstva-a-přesvědčení))*. 
+   1. Kněz: vyber si božstvo a přesvědčení *(viz [Božstva a přesvědčení](#božstva-a-přesvědčení), pokud netušíš, zvol Svaté světlo)*. 
 3. Vyber si **rasu** *(viz [rasy](#rasy))* a zaznač schopnost tvé rasy.  
 4. Vyber si **zázemí** *(viz [zázemí](#zázemí))*.  
 5. Vyber si **jazyky** *(rasa, povolání, zohledni zázemí, viz [jazyky](#jazyky))*.
@@ -101,8 +104,8 @@ Verze 0.4.2 - příručka hráče.
 9. Hoď si na **zlaťáky** *(2k6 \* 5 zlatých)* a zjisti **nosnost** své postavy *(10+síla slotů, u válečníka ještě \+odolnost)*.  
 10. Kup si **vybavení** *(viz [vybavení](#vybavení))* a vypočítej svou **třídu zbroje** TZ *(TZ 10+obratnost a nebo nasazená zbroj+obratnost).*
 11. Vyber si **kouzla**, pokud je má tvé povolání.
-    1. Kněz: vyber si dvě standardní [kněžské kouzla T1](#kněžská-kouzla-t1) a zaznač si jedno [extra kouzlo T1](#extra-kněžská-kouzla-od-božstva-t1) od tvého božstva.  
-    2. Kouzelník: vyber si tři [kouzelnická kouzla třídy T1](#kouzelnická-kouzla-t1), které máš vyzkoumané a zapsané ve svém grimoáru.  
+    1. Kněz: vyber si dvě standardní [kněžské kouzla T1](#kněžská-kouzla-t1) a zaznač si jedno [extra kouzlo T1](#extra-kněžská-kouzla-od-božstva-t1) od tvého božstva. *(doporučení: léčba zranění a světlo)*  
+    2. Kouzelník: vyber si tři [kouzelnická kouzla třídy T1](#kouzelnická-kouzla-t1), které máš vyzkoumané a zapsané ve svém grimoáru. *(doporučení: detekce magie, hořící ruce a mágova zbroj)*  
 12. Popiš svůj vzhled, zaznač svůj znak a jméno.
 
 ### Povolání
@@ -113,9 +116,9 @@ Verze 0.4.2 - příručka hráče.
 - **Mistrovství se zbraní:** vyber si typ zbraně, při používání této zbraně si přičti ***+2*** k hodům na útok a zranění *(zvedne se na +3 na úr4+, +4 úr7+, +5 úr10+)*.  
 - **Kuráž:** máš výhodu na hody na sílu a obratnost u manévrů, překonání protivníka *(např.: odstrčení, odzbrojení)* a uhnutí nebezpečí *(např.: výbuch)*.
 - **Nosič:** odolnost ti přidává navíc inventářové pole.
-- **Životy:** ***10*** + odolnost, +k10 za každou další úroveň.
+- **Životy:** ***8*** + odolnost, +k8 za každou další úroveň.
 - **Vybavení:** všechny obyčejné zbraně, zbroje a štíty.
-- **Talent(k10):** **1-3**: *\[+1 k síle, obratnosti a nebo odolnosti\]*, **4-5**: *\[+1 k TZ při nošení zbroje\]*, **6**: *\[při umírání se zvedneš s 1 ŽV, jednou za odpočinek\]*, **7**: *\[+3 inventářové sloty\]*, **8**: *\[odražení jednoho útoku, jednou za odpočinek\]* **9**: *\[další mistrovství se zbraní\]*, **10**: *\[jedna mistrovská zbraň se stane smrtící, krituje při 19-20 na kostce (přehoď duplikát, pokud nemáš volnou mistrovskou zbraň)\]*.
+- **Talent(k10):** **1-3**: *\[+1 k síle, obratnosti a nebo odolnosti\]*, **4**: *\[+1 k TZ při nošení zbroje\]*, **5**: *\[při umírání se zvedneš s 1 ŽV, jednou za odpočinek\]*, **6**: *\[odražení jednoho útoku, jednou za odpočinek\]* **7**: *\[další mistrovství se zbraní\]*, **8**: *\[jedna mistrovská zbraň se stane smrtící, krituje při 19-20 na kostce (přehoď duplikát, pokud nemáš volnou mistrovskou zbraň)\]*.
 
 #### 2. **Hraničář**  
 - **Bylinkářství:** hoď na inteligenci k připravení a okamžitému použití bylinného přípravku, neúspěšné pokusy vyžadují odpočinek před dalším pokusem *(každý přípravek se vyčerpává zvlášť)*.
@@ -183,7 +186,7 @@ Verze 0.4.2 - příručka hráče.
 #### 4. **Trpaslík**  
 *±150 let, ±150cm, ±80kg. Širocí, neústupní a industriální, původem z podzemí.*
 - **Jazyk navíc**: trpasličtina.  
-- **Statný**: \+2 životy na 1\. úrovni a +1 život za každou další úroveň.
+- **Statný**: \+2 životy na 1\. úrovni a +1 život za každou další úroveň. Výhody při hodech na obnovu životů při táboření.
 
 #### 5. **Půlork**  
 *±50 let, ±220cm, ±100kg. Velcí houževnatí kříženci na okrajích společnosti.*
@@ -379,7 +382,7 @@ Drobné předměty získané ze zázemí jsou zdarma k nošení.
 
 - **Ubytování a jídlo v hostinci za jednu noc**: 1 zl
 - **Hýření v hostinci po návratu z výpravy**: 10 zl/člena
-- **Najmutí družijníka**: 10 zl za týden
+- **Najmutí pomocníka**: 10 zl za týden
 - **Najmutí specialisty**: 100 zl za týden
 - **Dostavník**: 10 zl za den, pouze po cestách
 - **Loď**: 50 zl za den, pouze po vodě. *(šalupa, 300 slotů)*
@@ -776,12 +779,10 @@ Volnočasové aktivity trvají jeden oddech *(týden volného času)* v civiliza
    1. Každá hráčská postava může mít maximálně jednoho družiníka.  
    2. Družiníci se počítají jako nehráčské postavy a okamžitě umírají při 0 žv.  
    3. Družiníci nemají definované vlastnosti, na všechny hody s k20 se přidává pouze jejich úroveň a nebo CHA hráčské postavy, podle toho co je vyšší.  
-2. Typy družiníků: *(k6: 1-3: pomocník, 4-5: bojovník, 6: sesilatel)*  
-   1. **Pomocník** *(úr: 0, TZ: 10, k3 žv, dýka/kyj/prak: k4, unese 10 slotů)*  
-   2. **Bojovník** *(úr: 1, TZ: 13, k6 žv, kopí/meč/palcát: k6 \+ štít, unese 10 slotů)*  
-   3. **Sesilatel** *(úr: 0, TZ: 10, k3 žv, hůl: k4, akolyta/učeň, unese 10 slotů)*  
-      1. **Akolyta**: léčivý dotek OB 10 *(okamžitě, na dosah)*: vyléčí k4 žv, dokáže používat kněžské svitky a hůlky.  
-      2. **Učeň**: učňova střela OB 10 *(okamžitě, daleko)*: k4 magické poškození, dokáže používat kouzelnické svitky a hůlky.  
+2. Typy družiníků:  
+   1. **Pomocník**: hodí se na nošení zdroje světla, tahání zásob a jako potrava pro šípy *(úr: 0, TZ: 10, k3 žv, dýka/kyj/prak: k4, unese 10 slotů)*.
+   2. **Specialista**: specializovaný odborník, např.: pilot vzducholodě a nebo tlumočník.
+   3. **Zvláštní**: podivný spojenec, např.: ochočené monstrum.
 3. Morálka družiníků:  
    1. Když zemře a nebo upadne do bezvědomí půlka *(a víc)* skupiny, musí si hráčské postavy vedoucí družiníky hodit na morálku OB 15 CHA, při neúspěchu začne družiník panikařit a utíkat. Vypravěč může požadovat hod na morálku i v jiných stresujících situacích.  
    2. Pokud hráč zneužívá družiníka a nebo mu odmítá zaplatit, vypravěč tajně hodí OB 15 *(+CHA hráčské postavy)*. Při neúspěchu družiník zradí skupinu.  
@@ -882,7 +883,7 @@ Volnočasové aktivity trvají jeden oddech *(týden volného času)* v civiliza
 
 - Finty:
 
-- Kouzla T1 
+- Kouzla T1:
   1. XXX 
   2. XXX 
   3. XXX 
