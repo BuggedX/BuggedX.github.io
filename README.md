@@ -1,7 +1,7 @@
 # Temné stíny
 
 *Odlehčená stolní hra na hrdiny*.  
-Verze 0.4.3 - příručka hráče.
+Verze 0.4.4 - příručka hráče.
 
 ## Obsah
 
@@ -101,7 +101,7 @@ Verze 0.4.3 - příručka hráče.
    3. Limit smrtelníků je \+5.  
 7. Zapiš si **životy** ŽV *(na první úrovni maximum na tvé kostce povolání)* a pak přidej extra životy z odolnosti *(pouze na první úrovni)*.  
 8. Hoď si na **talent** svého povolání *(talent získáváš na lichých úrovních 1, 3, 5, 9)*.
-9. Hoď si na **zlaťáky** *(2k6 \* 5 zlatých)* a zjisti **nosnost** své postavy *(10+síla slotů, u válečníka ještě \+odolnost)*.  
+9. Hoď si na **zlaťáky** *(k6 \* 10 zlatých)* a zjisti **nosnost** své postavy *(10+síla slotů, u válečníka ještě \+odolnost)*.  
 10. Kup si **vybavení** *(viz [vybavení](#vybavení))* a vypočítej svou **třídu zbroje** TZ *(TZ 10+obratnost a nebo nasazená zbroj+obratnost).*
 11. Vyber si **kouzla**, pokud je má tvé povolání.
     1. Kněz: vyber si dvě standardní [kněžské kouzla T1](#kněžská-kouzla-t1) a zaznač si jedno [extra kouzlo T1](#extra-kněžská-kouzla-od-božstva-t1) od tvého božstva. *(doporučení: léčba zranění a světlo)*  
@@ -120,49 +120,31 @@ Verze 0.4.3 - příručka hráče.
 - **Vybavení:** všechny obyčejné zbraně, zbroje a štíty.
 - **Talent(k10):** **1-3**: *\[+1 k síle, obratnosti a nebo odolnosti\]*, **4**: *\[+1 k TZ při nošení zbroje\]*, **5**: *\[při umírání se zvedneš s 1 ŽV, jednou za odpočinek\]*, **6**: *\[odražení jednoho útoku, jednou za odpočinek\]* **7**: *\[další mistrovství se zbraní\]*, **8**: *\[jedna mistrovská zbraň se stane smrtící, krituje při 19-20 na kostce (přehoď duplikát, pokud nemáš volnou mistrovskou zbraň)\]*.
 
-#### 2. **Hraničář**  
-- **Bylinkářství:** hoď na inteligenci k připravení a okamžitému použití bylinného přípravku, neúspěšné pokusy vyžadují odpočinek před dalším pokusem *(každý přípravek se vyčerpává zvlášť)*.
-- **Bylinné přípravky:** ***mast*** *\[vyléčí 1 život, OB11\]*, ***budič*** *\[pouze na sebe, výhoda na útoky na 4 kola, OB12\]*, ***nátěr*** *\[výhoda k zranění proti určitému typu nepřítele na 4 kola, OB13\]*, ***protijed*** *\[vyléčí jednu otravu, OB14\]*, ***hojivé léčivo*** *\[jako lektvar léčení (k6 žv úr1+, 2k8 úr4+, 3k10 úr7+, 4k12 úr10), OB15\]*.
-- **Zálesák:** výhoda na hody na navigaci, stopování, přežití v divočině, divoká zvířata a plížení.
-- **Životy:** ***8*** + odolnost, +k8 za každou další úroveň.
-- **Vybavení:** lehké/střední zbroje, hraničářské zbraně.
-- **Talent(k8):** **1-2**: *\[+1 k síle a nebo obratnosti\],* **3-4**: *\[+1 k moudrosti a nebo inteligenci\]*, **5-6**: *\[+1 k útoku a zranění zblízka a nebo na dálku\]*, **7**: *\[získáš výhodu na vytvoření jednoho typu bylinného přípravku\],* **8**: *\[vyber si zbraň, budeš s ní způsobovat zranění k12\]*.
+#### 2. **Zloděj**  
+- **Magický amatér:** můžeš používat všechny svitky, hůlky a žezla. Sesílání přes charisma, při kritickém neúspěchu způsobíš kouzelnickou nehodu.
+- **Zákeřný útok:** tvé útoky na které máš výhodu *(např.: jsi skrytý a cíl o tobě neví)*, způsobují extra poškození, přidej kostky poškození zbraně navíc *(+1kX úr1+, +2kX úr4+, +3kX úr7+, +4kX úr10)*.    
+- **Zlodějské nástroje:** umíš používat a máš u sebe vždy zlodějské náčiní *(zdarma k nošení)*.
+- **Zlodějina:** máš výhody na hody na lezení, skrývání, plížení, převleky, klamání, vybírání kapes, odposlech, otevírání zámků, hledání a zneškodňování pastí.
+- **Životy:** ***6*** + odolnost, +k6 za každou další úroveň.
+- **Vybavení:** lehké zbroje a zlodějské zbraně.
+- **Talent(k6):** **1-2**: *\[+1 k síle, obratnosti nebo charisma\]*, **3**: *\[+1 k útoku a zranění zblízka a nebo na dálku\]*, **4**: *\[zákeřný útok má \+kostku navíc\]* **5**: *\[vyhneš se útoku a nebo prozrazení, jednou za odpočinek\]*, **6**: *\[výhody na iniciativu (přehoď duplikát)\]*.
 
 #### 3. **Kněz**  
 - **Božstvo:** vyber si božstvo a svatý symbol. Pokud provedeš šest hříchů proti zásadám tvého božstva, tvé božstvo tě zbaví kouzel a jsi exkomunikován *(dokud to neodčiníš)*.  
-- **Jazyk navíc:** vyber si 1 vzácný jazyk.  
+- **Jazyk navíc:** nebeština.  
 - **Inkantace:** znáš 2 kněžská kouzla T1, seslání přes moudrost, při hodu 1 uražení božstva *(hřích)*.
 - **Božský dar:** dle božstva dostáváš navíc extra kouzlo.  
 - **Životy:** ***6*** + odolnost, +k6 za každou další úroveň.  
 - **Vybavení:** všechny zbroje a štíty, kněžské zbraně.  
-- **Talent(k6):** **1-2**: *\[+1 k síle, odolnosti a nebo moudrosti\]*, **3**: *\[+1 k hodům na útok\]*, **4**: *\[+1 k sesílání kouzel\],* **5**: *\[výhoda na kouzlo, které znáš\]*. **6**: *\[při použití štěstí, přidej \+k6 (přehoď duplikát)\].*
+- **Talent(k6):** **1-2**: *\[+1 k síle, odolnosti a nebo moudrosti\]*, **3**: *\[+1 k sesílání kouzel\]*, **4**: *\[změň kritický neúspěch na kritický úspěch, jednou za odpočinek\]*,  **5**: *\[výhoda na kouzlo, které znáš\]*. **6**: *\[při použití štěstí, přidej \+k6 (přehoď duplikát)\].*
 
 #### 4. **Kouzelník**  
-- **Jazyky navíc:** vyber si 1 obecný a 1 vzácný jazyk.
-- **Kouzlení:** máš vyzkoumaná 3 kouzelnická kouzla třídy T1, sesílání přes inteligenci, při hodu 1 dojde k nehodě.
+- **Jazyky navíc:** vyber si 3 obecné a 1 vzácný jazyk.
+- **Kouzlení:** máš vyzkoumaná 3 kouzelnická kouzla třídy T1, sesílání přes inteligenci, při kritickém neúspěchu dojde k kouzelnické nehodě.
 - **Grimoár:** můžeš opsat kouzelný svitek kouzelnického kouzla do svého grimoáru, inteligence OB 15, při úspěchu se permanentně naučíš toto kouzlo nad rámec limitu, svitek je při pokusu vždy zničen *(grimoár je zdarma k nošení)*.
 - **Životy:** ***4*** + odolnost, +k4 za každou další úroveň.
 - **Vybavení:** pouze pistole, dýky a hole.
 - **Talent(k4):** **1**: *\[+1 k inteligenci, pokud jsi na max, tak dostaneš \+1 k seslání kouzla\]*,  **2**: *\[vyber si navíc jedno další kouzlo z třídy, kterou standardně znáš\]*, **3**: *\[výhoda na seslání jednoho známého kouzla\]*, **4**: *\[získáš kouzelnou hůlku libovolného kouzla, které máš vyzkoumané\]*.
-
-#### 5. **Bard**  
-- **Magický amatér:** můžeš používat všechny svitky a hůlky/žezla, seslání přes charisma, při hodu 1 způsobíš kouzelnickou nehodu.
-- **Inspirace:** hoď charisma OB12, jeden blízký cíl získá inspiraci *(\+k6 k hodům s k20)*, při neúspěchu vyčerpání. Každý max jedna kostka inspirace.
-- **Zlomyslný výsměch**: OB12 charisma, blízký cíl ti musí rozumnět. Cíl dostane psychického poškození a má nevýhodu na další hod *(1k4 úr1+, 2k4 úr4+, 3k4 úr7+, 4k4 úr10)*.  
-- **Muzikant**: máš hudební nástroj *(zdarma k nošení)*. 
-- **Bardský um:** výhody při hodech na řečnění, umění, hudbu, svádění, znalostech a diplomacii.
-- **Jazyky navíc:** vyber si 3 obecné a 1 vzácný jazyk.
-- **Životy:** ***6*** + odolnost, +k6 za každou další úroveň.
-- **Vybavení:** lehké a střední zbroje, bardské zbraně.
-- **Talent(k6):** **1-2**: *\[+1 k libovolné vlastnosti\]*, **3**: *\[+1 k útokům a nebo \+1 k seslání kouzel\]*, **4**: *\[inspirace a nebo výsměch je OB9\]*, **5**: *\[+1 k maximu družiníků\]*, **6**: *\[změň kritický neúspěch na kritický úspěch, jednou za odpočinek\]*.
-
-#### 6. **Zloděj**  
-- **Zákeřný útok:** tvé útoky na které máš výhodu *(např.: jsi skrytý a cíl o tobě neví)*, způsobují extra poškození, přidej kostky poškození zbraně navíc *(+1kX úr1+, +2kX úr4+, +3kX úr7+, +4kX úr10)*.    
-- **Zlodějské nástroje:** umíš používat a máš u sebe vždy zlodějské náčiní *(zdarma k nošení)*.
-- **Zlodějina:** máš výhody na hody na lezení, skrývání, plížení, převleky, vybírání kapes, odposlech, otevírání zámků, hledání a zneškodňování pastí.
-- **Životy:** ***6*** + odolnost, +k6 za každou další úroveň.
-- **Vybavení:** lehké zbroje a zlodějské zbraně.
-- **Talent(k6):** **1-2**: *\[+1 k síle, obratnosti nebo charisma\]*, **3**: *\[+1 k útokům\]*, **4**: *\[zákeřný útok má \+kostku navíc\]* **5**: *\[vyhneš se útoku a nebo prozrazení, jednou za odpočinek\]*, **6**: *\[výhody na iniciativu (přehoď duplikát)\]*.
 
 ### Rasy:
 
@@ -170,67 +152,60 @@ Verze 0.4.3 - příručka hráče.
 
 #### 1. **Člověk**  
 *±50 let, ±170cm, ±70kg. Nejpočetnější občané říše, jsou různorodí a všestranní.*
-- **Příležitostný**: hoď s výhodou na počáteční zlaťáky. 
+- **Příležitostný**: +30 zlatých při tvorbě postavy. 
 - **Přizpůsobivý**: při získání talentu si hoď dvakrát a vyber si.
 
-#### 2. **Půlelf**  
-*±150 let, ±180cm, ±60kg. Samostatní a cílevědomí kříženci.*
-- **Jazyk navíc**: vyber si navíc jeden obecný jazyk.   
-- **Ambiciózní**: jeden extra talent navíc na 1\. úrovni.
+#### 2. **Trpaslík**  
+*±150 let, ±150cm, ±80kg. Širocí, neústupní a industriální, původem z podzemí.*
+- **Jazyk navíc**: trpasličtina.  
+- **Statný**: \+2 životy na 1\. úrovni, +1 život za každou další úroveň a výhody na obnovu životů při táboření.
 
 #### 3. **Elf**  
 *±300 let, ±190cm, ±50kg. Štíhlí uprchlíci z jiného světa s náklonností k hmyzu a přírodě.*
 - **Jazyk navíc**: elfština.  
-- **Bystrý**: \+1 k hodům na útok na dálku a +1 k ověření seslání kouzla.
+- **Bystrý**: \+1 k hodům na útok a poškození na dálku a +1 k ověření seslání kouzla.
 
-#### 4. **Trpaslík**  
-*±150 let, ±150cm, ±80kg. Širocí, neústupní a industriální, původem z podzemí.*
-- **Jazyk navíc**: trpasličtina.  
-- **Statný**: \+2 životy na 1\. úrovni a +1 život za každou další úroveň. Výhody při hodech na obnovu životů při táboření.
+#### 4. **Půlčík**  
+*±100 let, ±90cm, ±20kg. Drobní chlupatí lidičkové, kteří mají odolný zažívací trakt.*
+- **Kradmý**: jednou za den se můžeš okamžitě skrýt, bez hodu, i kdyby to jinak normálně nebylo možné.  
+- **Drobný**: vejdeš se na těsná místa, možná že jsi převlečený a domestikovaný goblin.
 
 #### 5. **Půlork**  
 *±50 let, ±220cm, ±100kg. Velcí houževnatí kříženci na okrajích společnosti.*
 - **Tuhý**: pokud nemáš zbroj, tvá TZ je 11+obratnost.
 - **Mohutný**: \+1 k hodům na útok a zranění zblízka a \+1 inventářový slot.
 
-#### 6. **Půlčík**  
-*±100 let, ±90cm, ±20kg. Drobní chlupatí lidičkové, kteří mají odolný zažívací trakt.*
-- **Kradmý**: jednou za den se můžeš okamžitě skrýt, bez hodu, i kdyby to jinak normálně nebylo možné.  
-- **Drobný**: vejdeš se na těsná místa, ⅙ že jsi převlečený a domestikovaný goblin.
+#### 6. **Půlelf**  
+*±150 let, ±180cm, ±60kg. Vzácní, samostatní a cílevědomí kříženci.*
+- **Jazyk navíc**: vyber si navíc jeden obecný jazyk.   
+- **Ambiciózní**: získáš navíc jednu fintu na 1\. úrovni.
 
 ### **Zázemí:** 
 
 [Zpět na tvorbu postavy](#tvorba-postavy)
 
-*Kdo jsi byl předtím, než jsi se stal dobrodruhem? (můžeš si vzít zázemí i od jiného povolání)*
-
-*Válečník*
+*Kdo jsi byl předtím, než jsi se stal dobrodruhem?*
 
 - **Strážný**: strážil jsi zákon, pořádek a nebo movitého patrona, máš pouta a jejich klíč.
 - **Voják**: sloužil jsi u organizované armády a nebo kompanie, máš svůj bývalý tabard/varkoč.
 - **Barbar**: pocházíš z kmene žijícího mimo civilizaci, máš trofej z monstra a nebo zvířete.
 
-*Hraničář*
 - **Myslivec**: staral ses o přírodu v okolí civilizace, máš v kapse malého mazlíčka.
 - **Průzkumník**: mapoval jsi neprobádaná místa mimo civilizaci, máš kompas.
 - **Vyhnanec**: byl jsi vykázán ze své domoviny, máš u sebe drobnost na památku.
 
-*Kněz*
 - **Ministrant**: sloužil jsi v chrámu vybraného božstva, máš náhrdelník se svatým symbolem.
 - **Ranhojič**: pracoval jsi jako felčar, máš operační nástroje.
 - **Okultista**: byl jsi členem tajného spolku, máš knihu zakázaných rituálů.
 
-*Kouzelník*
 - **Učenec**: studoval jsi na vyhlášené univerzitě, máš učebnici historie a nebo arkány.
 - **Šlechtic**: pocházíš z urozeného rodu, máš pečetní prsten se symbolem tvého rodu.
 - **Nohsled**: asistoval jsi mocnému čaroději, máš poškozenou kouzelnou hůlku.
 
-*Bard*
 - **Obchodník**: vydělával jsi na přeprodávání zboží, máš klobouk a monokl.
 - **Cirkusák**: byl jsi putovním bavičem, máš převlek šaška.
 - **Podvodník**: podváděl jsi naivní měšťany, máš pytlík cinknutých kostek.
 
-*Zloděj*
 - **Špeh**: zabýval ses získáváním a předáváním informací, máš šifrovací kódovou knížku.
 - **Tulák**: putoval jsi krajem a dělal jsi co zrovna šlo, máš svůj věrný cestovní plášť.
 - **Zločinec**: živil ses nelegální činností, máš tetování zlodějského cechu.
@@ -318,11 +293,9 @@ Drobné předměty získané ze zázemí jsou zdarma k nošení.
 
 #### **Zdatnost dle povolání**:
 1. **Válečník**: všechny zbraně, zbroje a štíty.  
-2. **Hraničář**: pistole, bastard, kuš, luk, meč, dýka, kopí, hůl a lehké/střední zbroje.  
+2. **Zloděj**: pistole, rapír, kuš, meč, dýka, kyj, prak a lehké zbroje. 
 3. **Kněz**: pistole, kuš, palice, palcát, dýka, kyj, hůl a všechny zbroje a štíty.  
-4. **Kouzelník**: pistole, dýka, hůl.  
-5. **Bard**: pistole, rapír, kuš, meč, palcát, dýka, kyj, hůl, prak a lehké/střední zbroje.  
-6. **Zloděj**: pistole, rapír, kuš, meč, dýka, kyj, prak a lehké zbroje.
+4. **Kouzelník**: pistole, dýka, hůl. 
 
 *(bez zdatnosti jsou hody na útok se zbraní s nevýhodou).*
 
@@ -365,16 +338,16 @@ Drobné předměty získané ze zázemí jsou zdarma k nošení.
 
 *(zabírá jeden slot)*.
 
-- **Léčivý lektvar**: 150 zl *(k6 žv úr1+, 2k8 úr4+, 3k10 úr7+, 4k12 úr10)*
-- **Univerzální lék**: 150 zl *(vyléčí jednu nemoc/otravu)*
-- **Mutagen**: 150 zl *(dočasná schopnost z orgánu monstra)*
-- **Diamantový prášek**: 1000 zl *(pro mocné kouzla)*
-- **Očarování zbraně na \+1**: 300 zl *(vyber jméno)*
-- **Očarování zbroje na \+1**: 300 zl *(a nebo štítu)*
 - **Svitek kouzla T1**: 75 zl
 - **Svitek kouzla T2**: 150 zl
 - **Svitek kouzla T3**: 300 zl
 - **Elixír many**: 150 zl *(obnova vyčerpaného kouzla T1-3)*
+- **Léčivý lektvar**: 150 zl *(k6 žv úr1+, 2k8 úr4+, 3k10 úr7+, 4k12 úr10)*
+- **Univerzální lék**: 150 zl *(vyléčí jednu nemoc/otravu)*
+- **Mutagen**: 150 zl *(dočasná schopnost z orgánu monstra)*
+- **Očarování zbraně na \+1**: 300 zl *(vyber jméno)*
+- **Očarování zbroje na \+1**: 300 zl *(a nebo štítu)*
+- **Diamantový prášek**: 1000 zl *(pro mocné kouzla)*
 
 #### **Služby a transport**:
 
@@ -407,24 +380,24 @@ Drobné předměty získané ze zázemí jsou zdarma k nošení.
 
 #### **Kouzelnická kouzla T1**:  
 
-1. **Detekce magie**: \[soustředění, blízko\], cítíš přítomnost blízké magie, po dvou kolech rozeznáš obecné vlastnosti.  
-2. **Hořící ruce**: \[okamžité, blízko\], vychrlíš kužel plamene do blízké oblasti, všichni v oblasti dostanou k8 poškození, hořlavé předměty se vznítí.  
-3. **Jedovatý výstřik**: \[okamžitě, blízko\], zasažený cíl dostane k4 magického poškození a je otrávený (odolnost vs hod seslání, nevýhody hody s k20).  
-4. **Kouzelnická zbraň**: \[8 kol, na sebe\], tvá hůl způsobuje k8 magického poškození a útočíš s ní pomocí sesílacího bonusu.  
-5. **Levitující disk**: \[8 kol, blízko\], vytvoř disk, který unese až 20 slotů věcí po dobu 8 kol. Nedokáže překonávat propasti.
-6. **Magická střela**: \[okamžité, daleko\], vystřelíš zářící střelu magické energie, cíl dostane k8 magického poškození.  
-7. **Mágova zbroj**: \[8 kol, na sebe\], průhledná vrstva energie chrání tvé tělo, tvá TZ je 14 (18 při kritickém úspěchu).  
-8. **Nemrtvost**: \[soustředění, na dosah\], ostatky povstanou jako umrlec: *ÚR: 0, TZ: 10, ŽV: k3, útk \+0 k4*, pak se rozpadnou na prach.  
-9. **Očarování osoby**: \[8 dní, blízko\], jeden blízký humanoid úrovně 3 a nižší, k tobě bude přátelský po 8 dní nebo dokud neublížíš ty a nebo tví spojenci. Po skončení si je cíl vědom toho, že byl očarován.  
-10. **Odhalit**: \[okamžité, blízko\], ukončíš všechny efekty neviditelnosti v tvé blízkosti, uvědomíš si přítomnost a lokaci skrývajících se tvorů.
-11. **Pomalý pád**: \[okamžité *(reakce na pád)*, na sebe\], rychlost tvého pádu se okamžitě zpomalí, dokud bezpečně nepřistaneš.  
-12. **Poplach**: \[8 hodin, na dosah\], dotkni se předmětu a po dobu trvání budeš vědět, pokud se k němu přiblíží na dosah jiní než vybraní tvorové.  
-13. **Spánek**: \[okamžité, blízko\], živí tvorové v blízké oblasti okamžitě usnou pokud jsou úrovně 3 a nižší. Probudí se pokud jsou zraněni a nebo je s nimi zatřeseno.  
-14. **Světlo**: \[30 minut, na dosah\], jeden předmět začne svítit jasným světlem na blízkou vzdálenost.  
-15. **Šepot větru**: \[okamžité, daleko\], pošleš krátkou zprávu šeptem po větru do uší cíle.
-16. **Vzduch**: \[8 kol, na dosah\], vzduchová bublina kolem hlavy umožňuje dýchat v nehostinných podmínkách.  
-17. **Zapečetit**: \[8 kol, blízko\], zavřeš jeden průchod, k otevření musí tvor silou přehodit tvůj hod na seslání.  
-18. **Zestárnutí**: \[okamžitě, na dosah\], neživý předmět až do velikosti koně zestárne o 80 let.  
+1. **Břichomluvectví**: \[okamžité, daleko\]. Tvůj hlas zní z libovolného místa, které vidíš. Pomocí této drobné iluze dokážeš věrně napodobit hlas a nebo zvuky jiný tvorů které znáš. 
+2. **Detekce magie**: \[soustředění, blízko\], cítíš přítomnost blízké magie, po dvou kolech rozeznáš obecné vlastnosti.  
+3. **Hořící ruce**: \[okamžité, blízko\], vychrlíš kužel plamene do blízké oblasti, všichni v oblasti dostanou k8 poškození, hořlavé předměty se vznítí.  
+4. **Jedovatý výstřik**: \[okamžitě, blízko\], zasažený cíl dostane k4 magického poškození a je otrávený (odolnost vs hod seslání, nevýhody hody s k20).  
+5. **Kouzelnická zbraň**: \[8 kol, na sebe\], tvá hůl způsobuje k8 magického poškození a útočíš s ní pomocí sesílacího bonusu.  
+6. **Levitující disk**: \[8 kol, blízko\], vytvoř disk, který unese až 20 slotů věcí po dobu 8 kol. Nedokáže překonávat propasti.
+7. **Magická střela**: \[okamžité, daleko\], vystřelíš zářící střelu magické energie, cíl dostane k8 magického poškození.  
+8. **Mágova zbroj**: \[8 kol, na sebe\], průhledná vrstva energie chrání tvé tělo, tvá TZ je 14 (18 při kritickém úspěchu).  
+9. **Nemrtvost**: \[soustředění, na dosah\], ostatky povstanou jako umrlec: *ÚR: 0, TZ: 10, ŽV: k3, útk \+0 k4*, pak se rozpadnou na prach.  
+10. **Očarování osoby**: \[8 dní, blízko\], jeden blízký humanoid úrovně 3 a nižší, k tobě bude přátelský po 8 dní nebo dokud neublížíš ty a nebo tví spojenci. Po skončení si je cíl vědom toho, že byl očarován.  
+11. **Odhalit**: \[okamžité, blízko\], ukončíš všechny efekty neviditelnosti v tvé blízkosti, uvědomíš si přítomnost a lokaci skrývajících se tvorů.
+12. **Pomalý pád**: \[okamžité *(reakce na pád)*, na sebe\], rychlost tvého pádu se okamžitě zpomalí, dokud bezpečně nepřistaneš.  
+13. **Poplach**: \[8 hodin, na dosah\], dotkni se předmětu a po dobu trvání budeš vědět, pokud se k němu přiblíží na dosah jiní než vybraní tvorové.  
+14. **Spánek**: \[okamžité, blízko\], živí tvorové v blízké oblasti okamžitě usnou pokud jsou úrovně 3 a nižší. Probudí se pokud jsou zraněni a nebo je s nimi zatřeseno.  
+15. **Světlo**: \[30 minut, na dosah\], jeden předmět začne svítit jasným světlem na blízkou vzdálenost.  
+16. **Šepot větru**: \[okamžité, daleko\], pošleš krátkou zprávu šeptem po větru do uší cíle.
+17. **Vzduch**: \[8 kol, na dosah\], vzduchová bublina kolem hlavy umožňuje dýchat v nehostinných podmínkách.  
+18. **Zapečetit**: \[8 kol, blízko\], zavřeš jeden průchod, k otevření musí tvor silou přehodit tvůj hod na seslání.  
 
 ##### **Kouzelnické nehody k6 T1:**
 
@@ -694,7 +667,7 @@ Učení fint trvá jeden oddech *(týden volného času)*. Fintu se můžou post
 
 - **Puškař**: kombinací zručnosti a mechanických inovací *(drážkovaná mušketa \-\> jehlovka)* zrychlíš přebíjení svých mušket z PN na N *(přebití zabere jen celý pohyb)*, tvé pistole mají dvě hlavně a mohou vystřelit dvakrát, než potřebují přebít. Palné zbraně jsou v tvých rukou bezpečnější a ignorují vlastnost Neb *(nebezpečná)*.
 
-- **Parýrovací dýka**: když máš jednoruční zbraň, v druhé volné ruce můžeš mít parýrovací dýku \+1 TZ, když se trefíš primární zbraní při útoku zblízka, hoď také poškození dýky *(k4)* a vyber lepší hodnotu jako poškození.
+- **Parýrovací dýka**: když máš jednoruční zbraň, v druhé volné ruce můžeš mít parýrovací dýku \+1 TZ, když se trefíš primární zbraní při útoku zblízka, přidej také poškození dýky *(k4)*.
 
 - **Úhybný reflex**: v reakci na příchozí poškození si můžeš hodit na OB 12 OBR, při úspěchu dostaneš jen poloviční poškození, při neúspěchu se vyčerpáš *(finta se obnoví po dalším odpočinku)*.
 
@@ -719,7 +692,10 @@ Učení fint trvá jeden oddech *(týden volného času)*. Fintu se můžou post
 
 - **Přetížení**: můžeš se pokusit znovu seslat již vyčerpané kouzlo které znáš, bez ohledu na výsledek tě seslání stojí (k6\*třída kouzla) životů, při neúspěšném seslání se počítá jako kritické selhání.
 
-- **Homunkulus**: pomocí magického rituálu si ze své krve a masa vytvoříš drobného loajálního přítelíčka. Přítelíček umí létat a mluvit obecnou řečí. Pokud ho vidíš, můžeš skrze něj seslat kouzla. Přítelíček má TZ: 13, ŽV: 4, kousnutí: \+3 k2. Když o přítelíčka přijdeš, můžeš si vytvořit v civilizaci dalšího za cenu 100 zl.
+- **Bylinkářství:** nosíš u sebe bylinkářskou sadu *(zdarma k nošení)*. Hoď na inteligenci k připravení a okamžitému použití bylinného přípravku na cíl na dosah, neúspěšné pokusy vyžadují odpočinek před dalším pokusem *(každý přípravek se vyčerpává zvlášť)*.
+  * **Mast**: OB 9 INT na přípravu. Vyléčí 1 život.
+  * **Protijed**: OB 12 INT na přípravu. Vyléčí jednu otravu.
+  * **Hojivé léčivo**: OB 15 INT na přípravu. Vyléčí za k6 životů *(2k8 úr4+, 3k10 úr7+, 4k12 úr10)*.
 
 - **Používání jedů**: nosíš u sebe jedovou soupravu *(zdarma k nošení)*. Můžeš se pokusit připravit a okamžitě použít jed. Při selhání se o výrobu můžeš pokusit až po odpočinku *(každý jed se vyčerpává zvlášť)*.
   * **Jed zranění**: výroba OB 12 INT, jedna střela a nebo jeden úspěšný útok zbraní. OB 12 ODL, při neúspěchu dostane cíl k6 zranění *(k8 žv úr4+, k10 žv úr7+, k12 žv úr10)*.  
@@ -728,9 +704,9 @@ Učení fint trvá jeden oddech *(týden volného času)*. Fintu se můžou post
 
 #### Finty MOUDROST
 
-- **Psí výcvik**: získáš věrného ohaře*.* TZ:11, ŽV:4, kousnutí: \+1 k4, schopnost: psí čich *(výhody na čich)*. Ohař jedná v tvém tahu. Při ztracení svého ohaře musíš strávit týden volného času hledáním a trénováním nového. Ohař získá \+k4 životů za každý další level jeho majitele a další \+1 k útoku a zranění za každý druhý level jeho majitele.
+- **Psí výcvik**: získáš věrného ohaře*.* TZ:11, ŽV:4, kousnutí: \+1 k4, schopnost: psí čich *(výhody na čich)*. Ohař jedná v tvém tahu. Při ztracení svého ohaře musíš strávit týden volného času hledáním a trénováním nového. Ohař získá \+k4 životů za každý další level jeho majitele a další \+1 k útoku a zranění za každou druhou úroveň jeho majitele.
 
-- **Sběr trofejí**: dokážeš zpracovat úlovky, OB 12 MOU, (úrTvora\*k12) zl, trofej zabírá jeden inventářový slot *(na každou mršinu lze použít jen jednou)*.
+- **Zálesák:** získáš výhodu na hody na navigaci, stopování, přežití v divočině, divoká zvířata a na nenápadný přesun.
 
 - **Lékařství**: OB 12 MOU, na dosah, při úspěchu vyléčíš cíl pomocí své skromné lékárničky za k6 životů *(k8 žv úr4+, k10 žv úr7+, k12 žv úr10)*, lékárnička je k nošení zdarma, při selhání je tvá lékárnička vyčerpána a obnovíš si ji při odpočinku.
 
@@ -738,14 +714,13 @@ Učení fint trvá jeden oddech *(týden volného času)*. Fintu se můžou post
 
 #### Finty CHARISMA
 
-- **Břichomluvectví**: OB 12 CHA *(drobná iluze, při selhání se obnoví při odpočinku)*. Tvůj hlas zní z libovolného místa v dohledu. Pomocí této schopnosti dokážeš věrně napodobit hlas a nebo zvuky jiný tvorů. 
+- **Muzikant**: získáš libovolný hudební nástroj *(zdarma k nošení)*. Máš výhody na umění, hudbu, svádění, přemlouvání a upoutání pozornosti.
 
-- **Fascinace:** OB 12 CHA *(soustředění, 6 kol)*, vybrané blízcí tvorové tvé a nižší úrovně jsou znehybněny a fascinovány po dobu trvání, fascinace je přerušena zraněním daného tvora,  
-při neúspěchu vyčerpání *(obnoví se po odpočinku)*.
+- **Inspirace:** OB 12 CHA, jeden blízký cíl získá inspiraci *(\+k6 k hodům s k20)*, při neúspěchu vyčerpání. Každý max jedna kostka inspirace.
 
-- **Motivace**: OB 12 CHA, během táboření můžeš pronést motivační řeč, při úspěchu se všem spojencům obnoví štěstí.
+- **Motivace**: OB 15 CHA, během táboření můžeš pronést motivační řeč, při úspěchu se všem spojencům obnoví štěstí.
 
-- **Jít příkladem**: když zasáhneš nepřítele útokem, můžeš okamžitě hodit proti OB 12 CHA, při úspěchu bude jeden další útok tvého spojence proti cíli s výhodou *(při neúspěchu vyčerpání)*.
+- **Jít příkladem**: když zasáhneš nepřítele útokem, můžeš okamžitě hodit OB 12 CHA, při úspěchu bude jeden další útok tvého spojence proti cíli s výhodou *(při neúspěchu vyčerpání)*.
 
 ## Volnočasové aktivity
 
