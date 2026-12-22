@@ -117,7 +117,7 @@ Verze 0.4.4 - příručka hráče.
 - **Kuráž:** máš výhodu na hody na sílu a obratnost u manévrů, překonání protivníka *(např.: odstrčení, odzbrojení)* a uhnutí nebezpečí *(např.: výbuch)*.
 - **Nosič:** odolnost ti přidává navíc inventářové pole.
 - **Životy:** ***8*** + odolnost, +k8 za každou další úroveň.
-- **Vybavení:** všechny obyčejné zbraně, zbroje a štíty.
+- **Vybavení:** všechny zbraně, zbroje a štíty.
 - **Talent(k8):** **1-3**: *\[+1 k síle, obratnosti a nebo odolnosti\]*, **4**: *\[+1 k TZ při nošení zbroje\]*, **5**: *\[při umírání se zvedneš s 1 ŽV, jednou za odpočinek\]*, **6**: *\[odražení jednoho útoku, jednou za odpočinek\]* **7**: *\[další mistrovství se zbraní\]*, **8**: *\[jedna mistrovská zbraň se stane smrtící, krituje při 19-20 na kostce (přehoď duplikát, pokud nemáš volnou mistrovskou zbraň)\]*.
 
 #### 2. **Zloděj**  
@@ -126,16 +126,16 @@ Verze 0.4.4 - příručka hráče.
 - **Zlodějské nástroje:** umíš používat a máš u sebe vždy zlodějské náčiní *(zdarma k nošení)*.
 - **Zlodějina:** máš výhody na hody na lezení, skrývání, plížení, převleky, klamání, vybírání kapes, odposlech, otevírání zámků, hledání a zneškodňování pastí.
 - **Životy:** ***6*** + odolnost, +k6 za každou další úroveň.
-- **Vybavení:** lehké zbroje a zlodějské zbraně.
-- **Talent(k6):** **1-2**: *\[+1 k síle, obratnosti nebo charisma\]*, **3**: *\[+1 k útoku a zranění zblízka a nebo na dálku\]*, **4**: *\[zákeřný útok má \+kostku navíc\]* **5**: *\[vyhneš se útoku a nebo prozrazení, jednou za odpočinek\]*, **6**: *\[výhody na iniciativu (přehoď duplikát)\]*.
+- **Vybavení:** pistole, rapír, kuš, meč, dýka, kyj, prak a lehké zbroje. 
+- **Talent(k6):** **1-2**: *\[+1 k síle, obratnosti a nebo charisma\]*, **3**: *\[+1 k útoku a zranění zblízka a nebo na dálku\]*, **4**: *\[zákeřný útok má \+kostku navíc\]* **5**: *\[vyhneš se útoku a nebo prozrazení, jednou za odpočinek\]*, **6**: *\[výhody na iniciativu (přehoď duplikát)\]*.
 
 #### 3. **Kněz**  
 - **Božstvo:** vyber si božstvo a svatý symbol. Pokud provedeš šest hříchů proti zásadám tvého božstva, tvé božstvo tě zbaví kouzel a jsi exkomunikován *(dokud to neodčiníš)*.  
 - **Jazyk navíc:** nebeština.  
-- **Inkantace:** znáš 2 kněžská kouzla T1, seslání přes moudrost, při hodu 1 uražení božstva *(hřích)*.
+- **Inkantace:** znáš 2 kněžská kouzla T1, seslání přes moudrost, při hodu 1 uražení božstva *(hřích)*.  
 - **Božský dar:** dle božstva dostáváš navíc extra kouzlo.  
 - **Životy:** ***6*** + odolnost, +k6 za každou další úroveň.  
-- **Vybavení:** všechny zbroje a štíty, kněžské zbraně.  
+- **Vybavení:** pistole, kuš, palice, palcát, dýka, kyj, hůl, všechny zbroje a štíty.  
 - **Talent(k6):** **1-2**: *\[+1 k síle, odolnosti a nebo moudrosti\]*, **3**: *\[+1 k sesílání kouzel\]*, **4**: *\[změň kritický neúspěch na kritický úspěch, jednou za odpočinek\]*,  **5**: *\[výhoda na kouzlo, které znáš\]*. **6**: *\[při použití štěstí, přidej \+k6 (přehoď duplikát)\].*
 
 #### 4. **Kouzelník**  
