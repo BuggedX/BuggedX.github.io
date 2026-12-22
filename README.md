@@ -118,7 +118,7 @@ Verze 0.4.4 - příručka hráče.
 - **Nosič:** odolnost ti přidává navíc inventářové pole.
 - **Životy:** ***8*** + odolnost, +k8 za každou další úroveň.
 - **Vybavení:** všechny obyčejné zbraně, zbroje a štíty.
-- **Talent(k10):** **1-3**: *\[+1 k síle, obratnosti a nebo odolnosti\]*, **4**: *\[+1 k TZ při nošení zbroje\]*, **5**: *\[při umírání se zvedneš s 1 ŽV, jednou za odpočinek\]*, **6**: *\[odražení jednoho útoku, jednou za odpočinek\]* **7**: *\[další mistrovství se zbraní\]*, **8**: *\[jedna mistrovská zbraň se stane smrtící, krituje při 19-20 na kostce (přehoď duplikát, pokud nemáš volnou mistrovskou zbraň)\]*.
+- **Talent(k8):** **1-3**: *\[+1 k síle, obratnosti a nebo odolnosti\]*, **4**: *\[+1 k TZ při nošení zbroje\]*, **5**: *\[při umírání se zvedneš s 1 ŽV, jednou za odpočinek\]*, **6**: *\[odražení jednoho útoku, jednou za odpočinek\]* **7**: *\[další mistrovství se zbraní\]*, **8**: *\[jedna mistrovská zbraň se stane smrtící, krituje při 19-20 na kostce (přehoď duplikát, pokud nemáš volnou mistrovskou zbraň)\]*.
 
 #### 2. **Zloděj**  
 - **Magický amatér:** můžeš používat všechny svitky, hůlky a žezla. Sesílání přes charisma, při kritickém neúspěchu způsobíš kouzelnickou nehodu.
@@ -380,7 +380,7 @@ Drobné předměty získané ze zázemí jsou zdarma k nošení.
 
 #### **Kouzelnická kouzla T1**:  
 
-1. **Břichomluvectví**: \[okamžité, daleko\]. Tvůj hlas zní z libovolného místa, které vidíš. Pomocí této drobné iluze dokážeš věrně napodobit hlas a nebo zvuky jiný tvorů které znáš. 
+1. **Břichomluvectví**: \[okamžité, daleko\], tvůj hlas zní z libovolného místa, které vidíš. Pomocí této drobné iluze dokážeš věrně napodobit hlas a nebo zvuky jiný tvorů které znáš. 
 2. **Detekce magie**: \[soustředění, blízko\], cítíš přítomnost blízké magie, po dvou kolech rozeznáš obecné vlastnosti.  
 3. **Hořící ruce**: \[okamžité, blízko\], vychrlíš kužel plamene do blízké oblasti, všichni v oblasti dostanou k8 poškození, hořlavé předměty se vznítí.  
 4. **Jedovatý výstřik**: \[okamžitě, blízko\], zasažený cíl dostane k4 magického poškození a je otrávený (odolnost vs hod seslání, nevýhody hody s k20).  
