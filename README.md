@@ -130,10 +130,11 @@ Verze 0.4.4 - příručka hráče.
 - **Talent(k6):** **1-2**: *\[+1 k síle, obratnosti a nebo charisma\]*, **3**: *\[+1 k útoku a zranění zblízka a nebo na dálku\]*, **4**: *\[zákeřný útok má \+kostku navíc\]* **5**: *\[vyhneš se útoku a nebo prozrazení, jednou za odpočinek\]*, **6**: *\[výhody na iniciativu (přehoď duplikát)\]*.
 
 #### 3. **Kněz**  
-- **Božstvo:** vyber si božstvo a svatý symbol. Pokud provedeš šest hříchů proti zásadám tvého božstva, tvé božstvo tě zbaví kouzel a jsi exkomunikován *(dokud to neodčiníš)*.  
+- **Božstvo:** vyber si [božstvo](#božstva-a-přesvědčení). 
+- **Hříchy:** pokud naplníš své počítadlo hříchů *(6 segmentů)*, a jsi exkomunikován *(příjdeš o možnost seslat svá kouzla, dokud to neodčiníš)*. K počítadlu se přidává 1 až 3, dle závažnosti hříchu.
 - **Jazyk navíc:** nebeština.  
-- **Inkantace:** znáš 2 kněžská kouzla T1, seslání přes moudrost, při hodu 1 uražení božstva *(hřích)*.  
-- **Božský dar:** dle božstva dostáváš navíc extra kouzlo.  
+- **Inkantace:** znáš 2 kněžská kouzla T1, seslání přes moudrost, při kritickém neúspěchu si přidej 1 k počítadlu hříchů.  
+- **Božský dar:** dle božstva dostáváš navíc [extra kouzlo](#extra-kněžská-kouzla-od-božstva-t1).  
 - **Životy:** ***6*** + odolnost, +k6 za každou další úroveň.  
 - **Vybavení:** pistole, kuš, palice, palcát, dýka, kyj, hůl, všechny zbroje a štíty.  
 - **Talent(k6):** **1-2**: *\[+1 k síle, odolnosti a nebo moudrosti\]*, **3**: *\[+1 k sesílání kouzel\]*, **4**: *\[změň kritický neúspěch na kritický úspěch, jednou za odpočinek\]*,  **5**: *\[výhoda na kouzlo, které znáš\]*. **6**: *\[při použití štěstí, přidej \+k6 (přehoď duplikát)\].*
@@ -178,7 +179,7 @@ Verze 0.4.4 - příručka hráče.
 #### 6. **Půlelf**  
 *±150 let, ±180cm, ±60kg. Vzácní, samostatní a cílevědomí kříženci.*
 - **Jazyk navíc**: vyber si navíc jeden obecný jazyk.   
-- **Ambiciózní**: získáš navíc jednu fintu na 1\. úrovni.
+- **Ambiciózní**: získáš navíc jednu [fintu](#finty) na 1\. úrovni.
 
 ### **Zázemí:** 
 
