@@ -369,7 +369,7 @@ Drobné předměty získané ze zázemí jsou zdarma k nošení.
 
 [Zpět na obsah](#obsah)
 
-*Kouzelníci pouze kouzelnické svitky a hůlky, kněží pouze kněžské svitky a žezla, bardi smí využívat všechny svitky, hůlky a žezla.* 
+*Kouzelníci pouze kouzelnické svitky a hůlky, kněží pouze kněžské svitky a žezla.* 
 
 [Kouzelnická kouzla T1](#kouzelnická-kouzla-t1)
 [Kouzelnická kouzla T2](#kouzelnická-kouzla-t2)
